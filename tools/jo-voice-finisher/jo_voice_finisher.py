@@ -170,7 +170,7 @@ class VoiceFinisher(tk.Tk):
     def apply_settings(self):
         idx = self.current_index()
         if idx is None:
-            return
+            return False
         try:
             vals = {k: float(v.get()) for k, v in self.vars.items()}
             row = self.rows[idx]
@@ -189,8 +189,10 @@ class VoiceFinisher(tk.Tk):
             self.refresh()
             self.listbox.selection_set(idx)
             self.status.set("Settings applied.")
+            return True
         except Exception as exc:
             messagebox.showerror("Check settings", str(exc))
+            return False
 
     def remove_selected(self):
         idx = self.current_index()
@@ -224,7 +226,7 @@ class VoiceFinisher(tk.Tk):
                 filters.append(f"rubberband=pitch={pitch_factor:.8f}:tempo=1")
             else:
                 # Resample changes pitch and duration; atempo compensates duration.
-                filters.extend([f"asetrate={SAMPLE_RATE}*{pitch_factor:.8f}",
+                filters.extend([f"asetrate={int(round(SAMPLE_RATE * pitch_factor))}",
                                 f"aresample={SAMPLE_RATE}",
                                 f"atempo={1.0/pitch_factor:.8f}"])
         filters.append(f"atempo={row['speed']/100.0:.8f}")
@@ -248,7 +250,8 @@ class VoiceFinisher(tk.Tk):
         idx = self.current_index()
         if idx is None:
             return
-        self.apply_settings()
+        if not self.apply_settings():
+            return
         row = self.rows[idx]
         if shutil.which("ffplay") is None:
             messagebox.showinfo("Preview unavailable", "FFplay is not installed with your FFmpeg build. Export the clip and listen in your normal audio player.")
@@ -270,7 +273,8 @@ class VoiceFinisher(tk.Tk):
         if not self.rows:
             messagebox.showinfo("No audio", "Add at least one audio segment.")
             return
-        self.apply_settings()
+        if not self.apply_settings():
+            return
         target = filedialog.asksaveasfilename(defaultextension=".wav",
                     filetypes=[("WAV audio", "*.wav"), ("MP3 audio", "*.mp3")],
                     initialfile="jo-dialogue-finished.wav")
