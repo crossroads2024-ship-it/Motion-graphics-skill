@@ -168,11 +168,15 @@ Made by [Miftahul Islam Efaz](https://www.instagram.com/miftahul_islam_efaz/). I
 
 © 2026 Miftahul Islam Efaz. All rights reserved.
 
-
 ## JO Script Director
 
-A bilingual dialogue-writing and voice-direction skill for family animation. It assigns speech act, communicative intent, language-aware intonation, emotion, stress, pace, pauses and animation cues to **every spoken line**. It also creates a clean dialogue-only export for TTS and applies a production quality gate before recording.
+A bilingual dialogue-writing and voice-direction skill for family animation. It assigns speech act, communicative intent, language-aware intonation, emotion, stress, pace, pauses and animation cues to every spoken line. It also distinguishes ideal performance from what the selected TTS engine can actually deliver.
 
-Read [JO Script Director](skills/jo-script-director/SKILL.md) and its [intonation guide](skills/jo-script-director/intonation-guide.md), [script template](skills/jo-script-director/script-template.md), [quality checklist](skills/jo-script-director/quality-checklist.md) and [bilingual example](skills/jo-script-director/examples/bilingual-example.md).
+- [Main skill instructions](skills/jo-script-director/SKILL.md)
+- [Intonation guide](skills/jo-script-director/intonation-guide.md)
+- [Script template](skills/jo-script-director/script-template.md)
+- [Quality checklist](skills/jo-script-director/quality-checklist.md)
+- [Low-cost TTS workaround playbook](skills/jo-script-director/tts-workarounds.md)
+- [Bilingual example](skills/jo-script-director/examples/bilingual-example.md)
 
 For Claude Code, Codex or another agent that supports skills, tell it: **"Read skills/jo-script-director/SKILL.md and follow it for this episode."**
