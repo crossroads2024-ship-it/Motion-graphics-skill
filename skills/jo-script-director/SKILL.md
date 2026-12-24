@@ -53,6 +53,10 @@ Do not assume the user's current editor has a feature. Ask which editor or voice
 Include only useful cues: facial expression, eye direction, head movement, gesture, posture, and mouth movement. Keep physical action consistent with the scene.
 
 ### Step 6: Prepare TTS-ready output
+
+For phrase-level audio finishing, use the optional local utility in `tools/jo-voice-finisher/`. Read its README before giving setup instructions. It uses Python's Tkinter interface and local FFmpeg; it does not generate voices or upload audio. The utility supports importing phrase clips, trimming repeated copies of a source file, per-clip speed/pitch/volume, pauses, preview where FFplay is installed, and WAV/MP3 export. It is an audio assembly and finishing aid, not word-level intonation automation. Confirm the user's operating system and installed FFmpeg before claiming it is ready to run.
+
+
 Provide:
 - the fully directed script;
 - clean dialogue-only text;
