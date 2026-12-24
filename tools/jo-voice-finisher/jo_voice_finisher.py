@@ -299,7 +299,7 @@ class VoiceFinisher(tk.Tk):
                     concat_file = os.path.join(tmp, "concat.txt")
                     with open(concat_file, "w", encoding="utf-8") as f:
                         for item in rendered:
-                            safe = item.replace("'", "'\\''")
+                            safe = Path(item).as_posix().replace(chr(39), chr(92) + chr(39))
                             f.write("file '" + safe + "'\n")
                     if target.lower().endswith(".mp3"):
                         args = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0",
