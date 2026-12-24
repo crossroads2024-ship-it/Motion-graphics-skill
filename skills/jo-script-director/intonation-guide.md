@@ -1,73 +1,89 @@
 # Intonation and Prosody Guide
 
-This guide provides practical defaults for directing natural dialogue. Intonation is shaped by meaning, context, focus, emotion, and language. The contour labels are production shorthand, not a substitute for listening to a native speaker.
+This guide describes the intended human performance and practical ways to approximate it with limited TTS. Contour labels are production shorthand, not a substitute for listening to a native speaker.
 
 ## Contour notation
 
 - **Rising ↗:** pitch moves upward towards the end or on the focused element.
 - **Falling ↘:** pitch moves downward towards the end.
-- **Level →:** pitch is sustained or relatively even. Use sparingly; a truly flat monotone often sounds unnatural.
-- **Fall-rise ↘↗:** pitch falls, then rises. Often signals reservation, contrast, uncertainty, politeness, or an implied continuation.
-- **Rise-fall ↗↘:** pitch rises and then falls. Can signal strong emotion, emphasis, surprise, or confident insistence.
-- **Mixed:** describe the movement across the phrase, such as a small rise on the name followed by a fall on the main clause.
+- **Level →:** pitch is sustained or relatively even. Use sparingly.
+- **Fall-rise ↘↗:** pitch falls, then rises. Often signals reservation, contrast, uncertainty, politeness, or continuation.
+- **Rise-fall ↗↘:** pitch rises and then falls. Can signal strong emotion, emphasis, surprise, or insistence.
+- **Mixed:** describe movement across the phrase, such as a small rise on a name followed by a fall on the main clause.
 
 ## English: useful neutral defaults
 
-| Utterance type | Common neutral contour | Important qualification |
+| Utterance type | Common neutral contour | Qualification |
 |---|---|---|
-| Yes/no question: "Are you ready?" | Often rising ↗ | Can fall when confident, formal, rhetorical, or checking a known fact. |
-| WH-question: "Where are we going?" | Often falling ↘ | Can rise when surprised, asking for repetition, or keeping the question open. |
-| Statement: "I'm ready." | Often falling ↘ | Can rise when uncertain, seeking confirmation, or signalling continuation. |
-| List not yet complete | Often level or rising on non-final items; fall on final item | Follow the meaning and list structure. |
-| Confirmation check: "You're coming, right?" | Often rise on "right?" | A falling contour can sound more assertive. |
-| Echo question: "You did WHAT?" | Often rise-fall or strong rise | Expresses surprise or disbelief, not neutral curiosity. |
-| Polite request: "Could you help me?" | Often gentle fall-rise or rise | Avoid a mechanical, exaggerated rise. |
-| Incomplete thought | Often level or slight rise | Must sound unfinished, not like a completed statement. |
+| Yes/no question | Often rising ↗ | Can fall when confident, formal, rhetorical, or complete. |
+| WH-question | Often falling ↘ | Can rise when surprised, asking for repetition, or leaving the question open. |
+| Statement | Often falling ↘ | Can rise when uncertain or seeking confirmation. |
+| Incomplete list | Level or rising on non-final items; fall on final item | Follow meaning. |
+| Confirmation check | Often rise on the tag | A fall can sound more assertive. |
+| Echo question | Often rise-fall or strong rise | Surprise or disbelief. |
+| Polite request | Often gentle fall-rise or rise | Avoid an exaggerated mechanical rise. |
+| Incomplete thought | Often level or slight rise | Must sound unfinished. |
 
-## Russian: practical directing defaults
+## Russian: practical defaults
 
-Russian intonation is not simply English intonation with different words. Use the following as broad performance guidance and check naturalness with a fluent Russian speaker when precision matters.
+Russian is not English with different words. Use these as broad guidance and check naturalness with a fluent Russian speaker when precision matters.
 
-- Neutral complete statements commonly end with a falling contour.
+- Neutral complete statements commonly end with a fall.
 - Neutral information questions often have a prominent pitch movement on the focused word and a falling phrase ending.
 - Yes/no questions may rise, but the rise can be concentrated on the focused word rather than applied mechanically to the final syllable.
-- Contrastive focus can create a sharp pitch accent on the contrasted word.
-- Surprise, disbelief, insistence, politeness, and unfinished speech can change the contour substantially.
-- Avoid flattening Russian dialogue into a monotone. A level contour should be intentional and contextually justified.
+- Contrastive focus can create a sharp pitch accent.
+- Surprise, disbelief, insistence, politeness, and unfinished speech change the contour.
+- Avoid flattening Russian dialogue into monotone.
 
 ## Example: "Mom, am I Kazakh?"
 
-**Context A: sincere child asking for information**
-- Speech act: yes/no question.
+**Sincere child asking for information**
 - Intent: genuinely wants to know.
-- English contour: gentle rise ↗ towards "Kazakh".
+- Ideal contour: gentle rise towards and on "Kazakh".
 - Emotion: curious, slightly uncertain.
-- Stress: "Kazakh" carries the main focus.
-- Delivery: natural, light, not exaggerated.
+- Focus: "Kazakh".
+- Basic TTS route: use a question mark; set the line's pitch slightly above the character's neutral baseline if that is available; keep speed natural and volume gentle. This encourages a question but does not guarantee a rise specifically on "Kazakh".
+- Stronger workaround: generate "Mom, am I" and "Kazakh?" as separate phrase chunks, then join with a natural short pause. Listen for a seam. If the second chunk sounds detached, regenerate using a longer chunk such as "am I Kazakh?".
+- Status: **text-shaped** with one TTS line; **segmented** if the chunks are separately generated. Neither guarantees a precise within-word contour.
 
-**Context B: child repeating a question in disbelief**
-- Speech act: echo/confirmation question.
+**Disbelief**
 - Intent: checking something surprising.
-- Contour: stronger rise or rise-fall on "Kazakh".
-- Emotion: surprised, incredulous.
-- Delivery: more animated, with a slight pause before the focused word if natural.
+- Ideal contour: stronger rise or rise-fall on "Kazakh".
+- TTS route: slightly higher line pitch and more animated punctuation may help. Use phrase segmentation only if the result materially improves after listening.
 
-**Context C: child challenging an assumption**
-- Speech act: rhetorical or challenging question.
+**Challenge**
 - Intent: pushing back.
-- Contour: may fall ↘ or use a firm rise-fall.
-- Emotion: defensive or assertive.
-- Delivery: firm, not neutral curiosity.
+- Ideal contour: firm fall or rise-fall.
+- TTS route: lower or firmer line pitch if available, deliberate speed, and a full stop or question mark according to syntax. Do not rely on punctuation alone.
 
-Do not choose a contour from the sentence alone when scene context changes the meaning.
+## Practical TTS control ladder
+
+Use the least complex option that works:
+
+1. **Line-level controls:** speed, pitch, volume. Record exact settings or relative values against the character's normal preset.
+2. **Punctuation and wording:** use ordinary commas, full stops, question marks, ellipses, and sentence splitting. Use sparingly. Rewriting for natural focus is often better than adding punctuation.
+3. **Phrase segmentation:** split at a natural syntactic or breath boundary, not automatically before the target word. Give chunks IDs such as L014-A and L014-B. Generate separately and assemble in order.
+4. **Post-production:** if the editor offers pitch adjustment on a selected region, use a subtle change on the target phrase. A volume envelope changes loudness, not pitch. Check for metallic or unnatural sound.
+5. **Human recording:** reserve for a line where exact emotional or word-level intonation is essential and the automated result is not convincing.
+
+## Segmentation rules
+
+- Do not split every sentence. Reserve this for story-critical lines.
+- Prefer meaningful chunks, normally a short phrase rather than one isolated word.
+- Preserve the original complete line in the script and retain the same dialogue ID.
+- Add segment IDs, exact segment text, order, intended setting, and assembly note.
+- Avoid cutting through a word or consonant-vowel transition.
+- Use a small natural pause or a subtle crossfade only when it sounds right.
+- Compare the assembled line with a single-pass version. Keep the more natural take.
+- If the seam is audible, use a longer segment or revert to one pass.
 
 ## Stress and focus
 
-- Mark one primary focus word per short line unless the meaning genuinely requires more.
-- Stress is not the same as shouting.
-- Use contrastive stress only when there is a real contrast: "I said **TUESDAY**, not Thursday."
-- For Russian, mark lexical stress only when pronunciation guidance is needed or the word is ambiguous. Do not confuse sentence focus with lexical stress.
+- Mark one primary focus word per short line unless meaning requires more.
+- Stress is not shouting.
+- Use contrastive stress only when there is a real contrast.
+- For Russian, mark lexical stress only when pronunciation guidance is needed or the word is ambiguous. Do not confuse lexical stress with sentence focus.
 
-## Punctuation is not enough
+## Punctuation is not pitch automation
 
-Punctuation helps identify syntax, but it does not fully specify prosody. A question mark may accompany a falling rhetorical question. A full stop may accompany an uncertain rising statement. Always record the intended speech act and contour separately.
+Punctuation can influence phrasing and pauses. It cannot reliably place a pitch rise on one selected word. Never promise that a comma, capital letters, ellipses, or an exclamation mark will create a precise contour.
