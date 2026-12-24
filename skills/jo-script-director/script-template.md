@@ -11,7 +11,9 @@ Use this format for every episode. Duplicate the dialogue block for every spoken
 - **Scene objective:**
 - **Emotional progression:**
 - **Primary language:** Russian / English / mixed
-- **Target voice or TTS engine:** specify if known; otherwise "not selected"
+- **Voice/TTS engine:** specify if known; otherwise "not selected"
+- **Character voice baseline:** normal speed, pitch, and volume preset, if known
+- **Audio editor:** specify if known; otherwise "not selected"
 
 ## Scene [number]: [short title]
 
@@ -24,29 +26,50 @@ Use this format for every episode. Duplicate the dialogue block for every spoken
 **ID:** S01-L001  
 **Speaker:** [Character]  
 **Language:** [Russian / English]  
-**Spoken text:** "Exact words spoken by the character."  
+**Spoken text:** "Exact complete words spoken."  
 **Speech act:** [Question / statement / request / command / exclamation / fragment / other]  
 **Intent:** [What the character means to achieve]  
-**Intonation:** [Contour + where the pitch changes + why]  
+**Ideal intonation:** [Contour + exact focus location + why]  
 **Emotion:** [Primary emotion + nuance]  
 **Stress/focus:** [Word or syllable; explain only if useful]  
 **Pace:** [Slow / measured / natural / brisk / fast]  
-**Pause:** [Exact location and duration/purpose, or none]  
+**Pause:** [Exact location and purpose, or none]  
 **Voice quality:** [Warm / breathy / firm / hesitant / excited / etc., or neutral]  
-**Pronunciation:** [Only if needed]  
-**Animation cues:** [Face, eyes, head, gesture, posture, mouth movement]  
-**TTS implementation:** [Provider-specific supported controls, or "manual direction; engine not specified"]
+**Animation cues:** [Face, eyes, head, gesture, posture, mouth movement]
 
-Repeat this block for every line, including short interjections such as "Oh", "Hmm", laughter, and audible non-verbal vocalisations. Label non-verbal sounds separately from spoken dialogue.
+**TTS settings:**  
+- Speed: [value or baseline-relative direction]
+- Pitch: [value or baseline-relative direction]
+- Volume: [value or baseline-relative direction]
+- Punctuation/text shaping: [exact text treatment, if useful]
+- Implementation status: [direct / text-shaped / segmented / post-produced / approximate]
+- Limitation: [what the engine cannot target precisely]
+
+**Segment plan (only when needed):**
+
+| Segment ID | Exact text | Order | Settings / purpose |
+|---|---|---:|---|
+| S01-L001-A | [Phrase chunk] | 1 | [Settings] |
+| S01-L001-B | [Phrase chunk] | 2 | [Settings] |
+
+**Assembly note:** [Pause, order, room tone, crossfade, or "not needed"]
 
 ## Clean dialogue-only export
 
-Provide a separate block with only the exact spoken words, in recording order. Keep dialogue IDs and speaker labels as metadata, but do not include emotion labels, arrows, stage directions, or notes in the actual TTS text.
+Provide the complete original spoken line in recording order. Keep dialogue IDs and speaker labels as metadata, but do not include emotion labels, arrows, stage directions, or TTS notes in the actual text.
+
+## TTS settings sheet
+
+| Dialogue ID | Character | Speed | Pitch | Volume | Implementation status |
+|---|---|---|---|---|---|
+
+Use the user's actual available scale. Do not invent numeric values or assume a provider's parameter range.
 
 ## Production notes
 
 - **Ambiguous lines requiring approval:**
 - **Names and pronunciation:**
 - **Continuity checks:**
-- **TTS limitations:**
+- **Known TTS limitations:**
+- **Lines requiring manual editing or human recording:**
 - **Voice generation status:** Not generated / draft / approved
