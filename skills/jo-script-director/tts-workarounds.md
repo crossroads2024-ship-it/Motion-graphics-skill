@@ -66,6 +66,18 @@ Important distinctions:
 
 Use a human recording only when the line is emotionally central and the automated result repeatedly fails. A short manual recording can be reserved for a handful of key lines rather than the whole episode.
 
+## Local finishing utility
+
+The repository includes an optional offline desktop utility at `tools/jo-voice-finisher/`.
+
+Use it when the user has generated audio files and wants to:
+- trim one source recording into phrase-sized sections by adding the same file more than once;
+- arrange the sections in order;
+- set separate speed, pitch, volume, and pause values per section;
+- preview and export the assembled dialogue.
+
+It requires Python 3 and FFmpeg. FFplay is optional for in-app preview. The tool does not generate voices, infer word boundaries, display a waveform, or perform automatic word-level pitch automation. It is not a substitute for listening to the final joined line.
+
 ## Production decision
 
 For each line, choose one:
