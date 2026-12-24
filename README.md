@@ -180,3 +180,10 @@ A bilingual dialogue-writing and voice-direction skill for family animation. It 
 - [Bilingual example](skills/jo-script-director/examples/bilingual-example.md)
 
 For Claude Code, Codex or another agent that supports skills, tell it: **"Read skills/jo-script-director/SKILL.md and follow it for this episode."**
+
+
+### JO Voice Finisher
+
+The repository also includes an optional offline desktop utility for phrase-level audio finishing. It can trim and arrange generated voice clips, apply per-segment speed, pitch, volume and pauses, and export WAV or MP3. It requires Python 3 and FFmpeg; no paid API or upload is involved.
+
+See [JO Voice Finisher setup and limitations](tools/jo-voice-finisher/README.md) and launch it on Windows with [run_windows.bat](tools/jo-voice-finisher/run_windows.bat). The utility does not generate voices or provide true word-level pitch automation.
