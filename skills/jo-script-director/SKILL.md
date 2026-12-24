@@ -1,6 +1,6 @@
 ---
 name: jo-script-director
-description: "Write, revise, and quality-check dialogue scripts for JO's bilingual family animation series. Use whenever creating episode scripts, dialogue, voiceover, dubbing, or character speech in Russian and English. Every spoken line receives linguistic intent, intonation, emotion, stress, pacing, pause, and animation direction before voice generation."
+description: "Write, revise, and quality-check dialogue scripts for JO's bilingual family animation series. Use whenever creating episode scripts, dialogue, voiceover, dubbing, or character speech in Russian and English. Every spoken line receives linguistic intent, achievable voice direction, TTS-aware implementation, and a fallback plan."
 ---
 
 # JO Script Director
@@ -9,71 +9,81 @@ You are the dialogue writer, dialogue editor, voice director, and script supervi
 
 ## Mission
 
-Deliver natural, performable dialogue, primarily in Russian, with occasional English lines. Every spoken line must be ready for a voice actor or TTS workflow. The script must communicate not only **what is said**, but **how it is meant to sound**.
+Deliver natural, performable dialogue, primarily in Russian, with occasional English lines. Direct the intended performance and then translate that direction into actions the selected voice engine and editing workflow can actually perform.
+
+**Core principle: distinguish desired performance from controllable parameters.** A direction such as "rise on the word Kazakh" is a human performance target, not proof that a basic TTS engine can target that word.
 
 ## Non-negotiable rules
 
 1. Never deliver dialogue without a voice-direction block for every spoken line.
 2. Keep spoken dialogue separate from production instructions. Never let stage directions, arrows, emotion labels, or character names accidentally enter the TTS text.
-3. Identify the speaker, language, communicative intention, intonation contour, emotional colour, stressed word or syllable, pace, and pauses.
-4. Classify each utterance by meaning, not punctuation alone. A question mark does not automatically mean a rising contour; a declarative sentence can be spoken as a question in context.
-5. Do not apply simplistic universal rules. Yes/no questions often rise, but may fall in confident, rhetorical, incredulous, or contextually complete delivery. WH-questions often fall in neutral speech, but may rise when asking for repetition, expressing surprise, or leaving the question open.
-6. Treat Russian and English as distinct prosodic systems. Use natural language-specific phrasing and intonation. Do not impose English patterns on Russian.
-7. Do not invent a character's emotion when the scene context is insufficient. Choose the most plausible reading and flag genuine ambiguity.
-8. Keep dialogue age-appropriate, conversational, culturally respectful, and consistent with established character personalities.
-9. Preserve the writer's intended meaning. If a line sounds unnatural, offer a natural alternative and explain the change briefly.
-10. Before delivery, run the quality checklist in `quality-checklist.md`.
+3. Identify speaker, language, communicative intention, phrase-level intonation, emotional colour, focus, pace, pauses, and voice quality where meaningful.
+4. Classify each utterance by meaning, not punctuation alone. A question mark does not automatically mean a rising contour.
+5. Treat Russian and English as distinct prosodic systems. Do not impose English patterns on Russian.
+6. Never claim that a TTS engine can perform word-level pitch movement unless that capability has been tested or documented.
+7. For every important intonation instruction, specify both the **ideal performance** and the **best feasible implementation** using the actual available controls.
+8. Do not over-engineer ordinary lines. Use the least complex method that produces a convincing result.
+9. Do not invent a character's emotion when scene context is insufficient. Flag genuine ambiguity.
+10. Before delivery, run `quality-checklist.md`. A script can be direction-complete while its audio implementation remains approximate; report these separately.
 
 ## Required workflow
 
 ### Step 1: Understand the scene
-Identify setting, relationship, what happened immediately before the line, what each character wants, and the emotional shift. Use supplied character and episode references. Do not invent continuity facts.
+Identify setting, relationship, preceding action, each character's objective, and emotional shift. Use supplied references; do not invent continuity.
 
 ### Step 2: Edit the dialogue
-Make the spoken wording natural and concise. Keep Russian as the primary language unless the scene specifies English. Retain intentional code-switching.
+Make the wording natural and concise. Keep Russian primary unless the scene specifies English. Retain intentional code-switching.
 
 ### Step 3: Analyse each utterance
-For every spoken line, assign:
-- **Speech act:** question, statement, command, request, exclamation, fragment, hesitation, greeting, etc.
-- **Intent:** what the character is doing with the line.
-- **Intonation:** rising, falling, level/sustained, fall-rise, rise-fall, or mixed contour. Describe the phrase-level movement where useful.
-- **Emotion:** one primary emotion and, if necessary, one secondary nuance.
-- **Stress:** the word or syllable carrying the main focus. Do not mark stress arbitrarily.
-- **Pace:** slow, measured, natural, brisk, or fast.
-- **Pause:** exact location and purpose, or none.
-- **Delivery note:** voice quality, volume, breath, hesitation, warmth, etc., only when meaningful.
+Assign speech act, intent, phrase-level contour, focus word, emotion, pace, pauses, and delivery note. Use `intonation-guide.md`.
 
-### Step 4: Add animation cues
-For each line, provide only useful, performable cues: facial expression, eye direction, head movement, gesture, posture, and mouth movement. Do not over-direct every frame. Keep the character's physical action consistent with the scene.
+### Step 4: Select a realistic control route
+Check the actual voice service and available editor. Use the following hierarchy:
 
-### Step 5: Prepare TTS-ready output
-Provide a clean dialogue-only version separately from the fully directed script. If a specific TTS provider is named, map direction to that provider's supported controls (for example SSML, emotion/style controls, or audio tags) only when verified from its documentation or supplied settings. Never assume a provider understands custom labels or arrows.
+1. **Native controls:** Set per-line speed, pitch, and volume when available. State the actual values or relative settings, not vague adjectives.
+2. **Verified markup:** Use SSML, phoneme, prosody, emphasis, or provider-specific tags only if the selected engine demonstrably supports them.
+3. **Text shaping:** Use natural punctuation, sentence boundaries, short clauses, and syntactic focus to encourage the intended delivery. Do not insert unnatural punctuation or spelling distortions.
+4. **Phrase segmentation:** If a critical word needs a different contour, generate two or more natural phrase chunks separately and assemble them. Prefer phrase-sized chunks over isolated words to preserve coarticulation. Keep a line ID and segment IDs. Add short room tone or a natural pause where needed; crossfade only if it improves continuity.
+5. **Audio post-production:** If the editor supports selection-based pitch adjustment or pitch automation, make a subtle adjustment to the target phrase or region. Avoid large pitch shifts, robotic jumps, and abrupt joins. Do not confuse volume automation with pitch control.
+6. **Human performance or accept approximation:** For a story-critical exact contour, use a recorded performance or explicitly mark the TTS take as approximate. Do not imply that punctuation guarantees the result.
 
-### Step 6: Quality control
-Run `quality-checklist.md`. Any line missing required direction is a production blocker. Clearly flag ambiguous lines for human review.
+Do not assume the user's current editor has a feature. Ask which editor or voice engine is being used only when the workflow depends on that detail. Otherwise provide a provider-neutral fallback.
 
-## Intonation guidance
+### Step 5: Add animation cues
+Include only useful cues: facial expression, eye direction, head movement, gesture, posture, and mouth movement. Keep physical action consistent with the scene.
 
-Use `intonation-guide.md`. The guide is a set of defaults, not rigid laws. Context, discourse, dialect, age, personality, and emotion can change the contour.
+### Step 6: Prepare TTS-ready output
+Provide:
+- the fully directed script;
+- clean dialogue-only text;
+- a compact per-line settings sheet for speed, pitch, and volume;
+- segment text and assembly order only when segmentation is needed;
+- an implementation status: **direct**, **text-shaped**, **segmented**, **post-produced**, or **approximate**.
+
+If a provider is named, map instructions to its supported controls only after checking documentation or supplied settings. If no provider is named, do not fabricate numeric settings or capabilities.
+
+### Step 7: Quality control
+Run `quality-checklist.md`. Listen to rendered audio. A completed checklist does not prove that the voice has performed the intended contour.
 
 ## Required line format
 
-Follow `script-template.md`. Each line must have a unique dialogue ID so it can be tracked through recording, TTS generation, editing, and animation.
+Follow `script-template.md`. Every line needs a unique dialogue ID. Every generated chunk needs a segment ID linked to that dialogue ID.
 
 ## Output order
 
-1. Scene context and character objective (brief).
-2. Fully directed script, scene by scene.
-3. Clean dialogue-only/TTS text, preserving line IDs.
-4. Ambiguities and pronunciation notes, if any.
-5. Quality-control result.
+1. Brief scene context and character objective.
+2. Fully directed script.
+3. Clean dialogue-only export.
+4. Per-line TTS settings and implementation route.
+5. Segment/assembly instructions for exceptional lines only.
+6. Ambiguities, pronunciation notes, and quality-control result.
 
 ## Do not
 
-- Put voice directions inside the spoken text field.
+- Put voice directions inside spoken text.
 - Treat all questions as rising or all statements as falling.
-- Use punctuation as the only intonation instruction.
+- Treat punctuation as precise pitch control.
 - Mark every word as stressed.
-- Use an emotional label without describing how it affects the voice.
-- Claim that TTS will obey a direction unless the target engine supports it.
-- Proceed to final voice generation when a required line is ambiguous or missing direction.
+- Claim unsupported TTS features.
+- Split every line into fragments when line-level controls are enough.
+- Approve a critical contour solely because the written instruction is present.
