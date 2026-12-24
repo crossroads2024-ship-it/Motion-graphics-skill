@@ -167,3 +167,12 @@ Yes. It works with any agent that can run terminal commands and edit files, incl
 Made by [Miftahul Islam Efaz](https://www.instagram.com/miftahul_islam_efaz/). If you make something with it, tag me on Instagram.
 
 © 2026 Miftahul Islam Efaz. All rights reserved.
+
+
+## JO Script Director
+
+A bilingual dialogue-writing and voice-direction skill for family animation. It assigns speech act, communicative intent, language-aware intonation, emotion, stress, pace, pauses and animation cues to **every spoken line**. It also creates a clean dialogue-only export for TTS and applies a production quality gate before recording.
+
+Read [JO Script Director](skills/jo-script-director/SKILL.md) and its [intonation guide](skills/jo-script-director/intonation-guide.md), [script template](skills/jo-script-director/script-template.md), [quality checklist](skills/jo-script-director/quality-checklist.md) and [bilingual example](skills/jo-script-director/examples/bilingual-example.md).
+
+For Claude Code, Codex or another agent that supports skills, tell it: **"Read skills/jo-script-director/SKILL.md and follow it for this episode."**
