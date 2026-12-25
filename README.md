@@ -168,22 +168,31 @@ Made by [Miftahul Islam Efaz](https://www.instagram.com/miftahul_islam_efaz/). I
 
 © 2026 Miftahul Islam Efaz. All rights reserved.
 
-## JO Script Director
+## JO Studio production suite
 
-A bilingual dialogue-writing and voice-direction skill for family animation. It assigns speech act, communicative intent, language-aware intonation, emotion, stress, pace, pauses and animation cues to every spoken line. It also distinguishes ideal performance from what the selected TTS engine can actually deliver.
+This repository also contains a dedicated production workflow for JO, an original Russian-only black-and-white animated family sitcom. It combines story development, sitcom comedy, idiomatic Russian dialogue, voice performance, 2D animation, storyboarding, lip sync, audio and release QA.
 
-- [Main skill instructions](skills/jo-script-director/SKILL.md)
-- [Intonation guide](skills/jo-script-director/intonation-guide.md)
-- [Script template](skills/jo-script-director/script-template.md)
-- [Quality checklist](skills/jo-script-director/quality-checklist.md)
-- [Low-cost TTS workaround playbook](skills/jo-script-director/tts-workarounds.md)
-- [Bilingual example](skills/jo-script-director/examples/bilingual-example.md)
+Start here:
+- [JO Studio Director: master workflow](skills/jo-script-director/SKILL.md)
+- [JO Series Bible](skills/jo-script-director/series-bible.md)
+- [Comedy and Story Writing Guide](skills/jo-script-director/comedy-writing-guide.md)
+- [Russian Dialogue Guide](skills/jo-script-director/russian-dialogue-guide.md)
+- [Voice Performance and TTS Guide](skills/jo-script-director/voice-performance-guide.md)
+- [Intonation and Prosody Guide](skills/jo-script-director/intonation-guide.md)
+- [2D Animation and Storyboard Guide](skills/jo-script-director/animation-direction-guide.md)
+- [Integrated Production Pipeline](skills/jo-script-director/production-pipeline.md)
+- [Russian-only Production Gates](skills/jo-script-director/production-gates.md) and [checker](tools/jo-language-gate/check_ru.py)
+- [Production Script Template](skills/jo-script-director/script-template.md)
+- [Studio Quality Checklist](skills/jo-script-director/quality-checklist.md)
+- [Low-Cost TTS Workarounds](skills/jo-script-director/tts-workarounds.md)
+- [JO Voice Finisher](tools/jo-voice-finisher/README.md)
 
-For Claude Code, Codex or another agent that supports skills, tell it: **"Read skills/jo-script-director/SKILL.md and follow it for this episode."**
+### JO tool and cost policy
 
+The general Motion Video Director workflow contains optional and paid-provider integrations. They are not JO defaults. JO is local-first and must not require ElevenLabs credits or another paid voice subscription unless the user explicitly approves a change. Check model, voice and dataset licences separately before commercial use. The JO Voice Finisher edits generated audio; it does not generate voices.
 
-### JO Voice Finisher
+For JO, tell your coding agent: **"Read skills/jo-script-director/SKILL.md and follow the complete JO Studio workflow. Continue from the current approved production stage."**
 
-The repository also includes an optional offline desktop utility for phrase-level audio finishing. It can trim and arrange generated voice clips, apply per-segment speed, pitch, volume and pauses, and export WAV or MP3. It requires Python 3 and FFmpeg; no paid API or upload is involved.
+## General Motion Video Director
 
-See [JO Voice Finisher setup and limitations](tools/jo-voice-finisher/README.md) and launch it on Windows with [run_windows.bat](tools/jo-voice-finisher/run_windows.bat). The utility does not generate voices or provide true word-level pitch automation.
+The general-purpose motion graphics and video editing skill remains separate. Its existing installation, rendering and editing documentation above is unchanged. Provider-specific instructions apply only when that workflow is explicitly selected, not automatically to JO.
