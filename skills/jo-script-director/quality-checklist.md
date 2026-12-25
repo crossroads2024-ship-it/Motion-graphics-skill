@@ -15,20 +15,26 @@ A JO episode is not production-ready because its script is complete or its video
 - [ ] The family's affection and credibility remain intact.
 - [ ] The scene is original and does not copy a named show's protected expression.
 
-## Russian dialogue naturalness
-- [ ] Russian-led dialogue was composed directly in Russian.
+## Russian-only language compliance and editorial quality
+- [ ] Every spoken line is entirely in Russian.
+- [ ] Every audience-facing text element is in Russian, including titles, captions, subtitles, signs, labels, phone screens, messages and graphics.
+- [ ] No English or other foreign-language sentence, phrase, quotation, catchphrase or isolated word remains in the episode.
+- [ ] A character teaching, quoting, practising or misunderstanding another language does not create an exception: convey the meaning in Russian.
+- [ ] Proper names and unavoidable brand names are rendered in their normal Russian/Cyrillic form where one exists; they are not used to introduce foreign-language dialogue.
+- [ ] A text scan for Latin-script and other non-Russian text has been completed as a detection aid.
+- [ ] The complete script and all visible text have also been manually inspected; a scan alone is not a PASS.
 - [ ] Every line sounds plausible when spoken aloud in context.
-- [ ] Word order, vocabulary, particles, pronouns, address and register are idiomatic.
+- [ ] Grammar, syntax, agreement, case, aspect, word order, vocabulary, particles, pronouns, address and register are correct and idiomatic.
 - [ ] Replies connect naturally to the preceding line.
 - [ ] Dialogue sounds spoken rather than written, translated or generated.
 - [ ] Children's vocabulary and reasoning are age-appropriate.
 - [ ] Characters have distinct vocabulary, rhythm and humour.
-- [ ] English and Russian code-switching is motivated by character or story.
 - [ ] The full exchange has been read aloud.
 - [ ] Idioms, set phrases, teasing expressions and clipped replies pass the separate idiom audit.
 - [ ] Uncertain expressions are flagged for native-speaker review.
 - [ ] Internal review is not falsely described as native review.
 - [ ] No claim of corpus checking is made unless the corpus was actually consulted.
+- [ ] Any prohibited foreign-language wording or unresolved material grammar issue results in SCRIPT REVISE, never SCRIPT PASS.
 
 ## Character and continuity
 - [ ] Dialogue and behaviour match the approved series bible.
@@ -103,7 +109,7 @@ A JO episode is not production-ready because its script is complete or its video
 
 ## Release decision
 
-**SCRIPT PASS:** Story, comedy, character voice, idiomatic Russian and production dialogue pass.
+**SCRIPT PASS:** Story, comedy, character voice, Russian-only compliance, grammar, idiomatic Russian and production dialogue pass. No prohibited foreign-language wording remains.
 
 **SCRIPT REVISE:** An important line, story beat or character action remains unnatural or unclear.
 
