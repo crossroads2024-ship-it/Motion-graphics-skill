@@ -29,8 +29,9 @@ Before substantive JO work, read the relevant documents in this folder:
 8. production-pipeline.md: project phases, approval gates, local-first policy and licensing.
 9. script-template.md: production document format.
 10. tts-workarounds.md: phrase-level TTS and editing fallback methods.
+11. tts-voice-library.md: approved Russian TTS candidates, model provenance, commercial licensing and local-first voice generation.
 
-11. production-gates.md: mandatory Russian-only gates A to G, checklists and the tool that checks them.
+12. production-gates.md: mandatory Russian-only gates A to G, checklists and the tool that checks them.
 
 Read the JO Voice Finisher README before giving setup or operating instructions for that utility. It edits audio; it does not generate voices.
 
@@ -52,6 +53,7 @@ The general Motion Video Director skill may be used as a technical reference for
 12. Do not invent TTS controls, numeric settings, SSML support or phoneme accuracy.
 13. Do not use ElevenLabs or consume paid voice credits by default. No paid API or subscription may be activated without explicit user approval.
 14. Verify code, model-weight, voice and dataset licences separately before recommending a TTS engine for commercial publication.
+15. Use tts-voice-library.md as the source of truth for JO's local Russian TTS candidates. Do not depend on free hosted voice services or assume a model is commercially cleared because its code is open source.
 15. Animation must support the acting. Do not add movement merely to fill time.
 16. Use reusable character assets and simple 2D cutout rigs as the default production hypothesis, but test a short pilot before committing.
 17. Do not assume automatic lip sync is accurate for Russian. Review and correct it manually.
@@ -176,7 +178,7 @@ Record clean, unprocessed takes with consistent microphone distance. Keep raw or
 
 Have a native Russian reviewer check idiomatic delivery, pronunciation and stress before the final audio lock. The pilot may use provisional takes while that review is pending, but it must not be marked linguistically approved.
 
-Use local/free TTS only as a fallback or comparison if human recording is unavailable or unsuitable. No paid voice provider is the default. If a model's commercial terms are unclear, mark it research-only.
+Use local/free TTS only as a fallback or comparison if human recording is unavailable or unsuitable. No paid voice provider is the default. Read tts-voice-library.md, use only models whose exact versions and training chains have been checked, and mark unclear models research-only. The current verified Russian Piper starter set contains three commercially listed candidates, not enough for a distinct six-to-eight-character cast.
 
 ### Phase 7: Visual development and storyboard
 

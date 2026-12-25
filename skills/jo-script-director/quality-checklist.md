@@ -74,6 +74,10 @@ Stage gates and their checks: production-gates.md.
 - [ ] Characters are distinguishable without relying only on extreme pitch shifts.
 - [ ] No paid credits or subscriptions are used without explicit approval.
 - [ ] Code, model weights, voice and dataset licences are separately checked.
+- [ ] The exact model card and full training chain are retained for every selected synthetic voice.
+- [ ] Only voices cleared for the intended commercial use are used in monetised JO output.
+- [ ] Local TTS generation is repeatable without depending on a hosted free tier or API quota.
+- [ ] A failed voice generation never silently substitutes an unapproved voice.
 - [ ] Audio has actually been listened to before it is marked reviewed.
 
 ## Audio quality
