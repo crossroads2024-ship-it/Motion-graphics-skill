@@ -16,6 +16,8 @@ A JO episode is not production-ready because its script is complete or its video
 - [ ] The scene is original and does not copy a named show's protected expression.
 
 ## Russian-only language compliance and editorial quality
+Stage gates and their checks: production-gates.md.
+
 - [ ] Every spoken line is entirely in Russian.
 - [ ] Every audience-facing text element is in Russian, including titles, captions, subtitles, signs, labels, phone screens, messages and graphics.
 - [ ] No English or other foreign-language sentence, phrase, quotation, catchphrase or isolated word remains in the episode.

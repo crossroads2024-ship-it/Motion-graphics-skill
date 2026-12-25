@@ -176,7 +176,7 @@ If a character changes shape between shots, fix the model or rig rather than hid
 Before building a full episode pipeline, produce one 30 to 60 second scene containing:
 - two or more characters;
 - Russian dialogue;
-- one English phrase if the story requires it;
+- one phone screen or sign with Russian text;
 - one close-up reaction;
 - one prop interaction;
 - one comic pause;

@@ -1,5 +1,7 @@
 # JO Episode 2 Pilot: Jonathan's Entrance to the Final Gag
 
+> **HOLD (Russian-only policy).** This brief predates the policy and contains English dialogue. It fails stage A. Do not record or animate it until the owner approves a Russian-only script.
+
 ## Purpose
 
 Build the first approximately 40-second proof of the JO production workflow using the already approved Episode 2 dialogue. Test natural recorded voices, the existing Python animation rig, reusable drawings, facial acting, shot timing and the final visual joke.

@@ -170,7 +170,7 @@ Made by [Miftahul Islam Efaz](https://www.instagram.com/miftahul_islam_efaz/). I
 
 ## JO Studio production suite
 
-This repository also contains a dedicated production workflow for JO, an original Russian-first black-and-white animated family sitcom. It combines story development, sitcom comedy, idiomatic Russian dialogue, voice performance, 2D animation, storyboarding, lip sync, audio and release QA.
+This repository also contains a dedicated production workflow for JO, an original Russian-only black-and-white animated family sitcom. It combines story development, sitcom comedy, idiomatic Russian dialogue, voice performance, 2D animation, storyboarding, lip sync, audio and release QA.
 
 Start here:
 - [JO Studio Director: master workflow](skills/jo-script-director/SKILL.md)
@@ -181,6 +181,7 @@ Start here:
 - [Intonation and Prosody Guide](skills/jo-script-director/intonation-guide.md)
 - [2D Animation and Storyboard Guide](skills/jo-script-director/animation-direction-guide.md)
 - [Integrated Production Pipeline](skills/jo-script-director/production-pipeline.md)
+- [Russian-only Production Gates](skills/jo-script-director/production-gates.md) and [checker](tools/jo-language-gate/check_ru.py)
 - [Production Script Template](skills/jo-script-director/script-template.md)
 - [Studio Quality Checklist](skills/jo-script-director/quality-checklist.md)
 - [Low-Cost TTS Workarounds](skills/jo-script-director/tts-workarounds.md)

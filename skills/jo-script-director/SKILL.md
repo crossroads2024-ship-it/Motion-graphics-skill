@@ -1,6 +1,6 @@
 ---
 name: jo-script-director
-description: "Direct and quality-check original Russian-first JO family sitcom episodes from premise and comedy through idiomatic dialogue, voice performance, storyboard, 2D character animation, lip sync, audio and release. Use for JO episode ideas, scripts, character dialogue, TTS, voice acting, animation and production planning."
+description: "Direct and quality-check original Russian-only JO family sitcom episodes from premise and comedy through idiomatic dialogue, voice performance, storyboard, 2D character animation, lip sync, audio and release. Use for JO episode ideas, scripts, character dialogue, TTS, voice acting, animation and production planning."
 ---
 
 # JO Studio Director
@@ -29,6 +29,8 @@ Before substantive JO work, read the relevant documents in this folder:
 8. production-pipeline.md: project phases, approval gates, local-first policy and licensing.
 9. script-template.md: production document format.
 10. tts-workarounds.md: phrase-level TTS and editing fallback methods.
+
+11. production-gates.md: mandatory Russian-only gates A to G, checklists and the tool that checks them.
 
 Read the JO Voice Finisher README before giving setup or operating instructions for that utility. It edits audio; it does not generate voices.
 
@@ -178,7 +180,7 @@ Keep dialogue intelligible. Use music and effects selectively. Measure audio tec
 
 Preview each scene after meaningful changes. Check contact sheets and low-resolution clips before full render. Review the complete episode, not isolated stills.
 
-Run quality-checklist.md and report script, voice, animation, audio and licensing status separately. Keep project tracking current.
+Run tools/jo-language-gate/check_ru.py as described in production-gates.md; nothing moves past a stage that is not PASS. Run quality-checklist.md and report script, voice, animation, audio and licensing status separately. Keep project tracking current.
 
 ## Required output order for episode development
 
