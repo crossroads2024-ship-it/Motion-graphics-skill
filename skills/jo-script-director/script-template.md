@@ -56,8 +56,8 @@ Repeat this block for each spoken line.
 
 - Dialogue ID: S01-L001
 - Speaker:
-- Language:
-- Spoken text: exact approved words
+- Language: Russian only
+- Spoken text: exact approved Russian words
 - Speech act:
 - Conversational function:
 - Objective:
