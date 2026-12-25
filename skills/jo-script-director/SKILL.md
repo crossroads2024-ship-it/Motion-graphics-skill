@@ -116,13 +116,15 @@ Convert approved dialogue using script-template.md. Every line must include:
 
 Provide a clean dialogue-only export that exactly preserves approved words.
 
-### Phase 6: Voice auditions
+### Phase 6: Human voice recording first
 
-Read voice-performance-guide.md and intonation-guide.md. Test free/local candidates with the same audition pack. Do not choose a voice from a model description alone.
+Read voice-performance-guide.md and intonation-guide.md. The default JO pilot uses available performers to record the approved lines on a phone in a quiet room. This is the lowest-cost route to natural acting and avoids dependence on synthetic voices.
 
-Record the engine, version, voice, settings, actual audio sample, licence status and observed limitations. Select provisional voices only after listening to several lines and a complete exchange.
+Record clean, unprocessed takes with consistent microphone distance. Keep raw originals, identify performer and dialogue ID, and obtain written permission for the intended use. For minors, obtain appropriate parent or guardian permission. Do not upload private recordings to third-party services without approval.
 
-No paid voice provider is the default. If a model's commercial terms are unclear, mark it research-only.
+Have a native Russian reviewer check idiomatic delivery, pronunciation and stress before the final audio lock. The pilot may use provisional takes while that review is pending, but it must not be marked linguistically approved.
+
+Use local/free TTS only as a fallback or comparison if human recording is unavailable or unsuitable. No paid voice provider is the default. If a model's commercial terms are unclear, mark it research-only.
 
 ### Phase 7: Visual development and storyboard
 
