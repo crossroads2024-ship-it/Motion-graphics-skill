@@ -35,7 +35,7 @@ This is the working continuity reference for the JO animated family sitcom. It s
 
 - Role: father; foreign English teacher.
 - Relationship: loving husband and engaged father.
-- Established story evidence: playful, affectionate, sometimes overexcited by the children's English, and capable of becoming emotionally touched.
+- Established story evidence: playful, affectionate, sometimes overexcited by the children's language-learning efforts, and capable of becoming emotionally touched.
 - Writing direction: Russian should sound like a believable person speaking Russian, not a caricatured foreigner. His profession as an English teacher may shape his knowledge, stories and behaviour, but he and the other characters still speak only Russian in the series.
 - Performance direction: distinguish warmth, amusement, surprise and sincere emotion. Do not use one generic cheerful delivery.
 - Do not invent his nationality, accent details, backstory or biography unless supplied by the user.
