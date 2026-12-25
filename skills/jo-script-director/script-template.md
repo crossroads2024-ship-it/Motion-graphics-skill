@@ -1,99 +1,157 @@
-# JO Script Director: Production Script Template
+# JO Production Script and Storyboard Template
 
-Use this format for every episode. The natural dialogue draft must be approved before it is converted into this production format. Duplicate the dialogue block for every spoken line.
+Use this template after the premise and natural dialogue have passed their first review. Do not let production formatting make the dialogue sound more formal.
 
 ## Episode header
 
-- **Series:**
-- **Episode / scene:**
-- **Scene location and time:**
-- **Characters present:**
-- **Scene objective:**
-- **Emotional progression:**
-- **Primary language:** Russian / English / mixed
-- **Dialogue drafting language:** Compose directly in the target language; do not translate from English unless requested.
-- **Voice/TTS engine:** specify if known; otherwise "not selected"
-- **Character voice baseline:** normal speed, pitch, and volume preset, if known
-- **Audio editor:** specify if known
-- **Character speech references:** link or describe established vocabulary, rhythm, age, and relationship-specific speech patterns.
+- Series: JO
+- Episode / scene:
+- Working title:
+- Target duration:
+- Format / aspect ratio:
+- Scene location and time:
+- Characters present:
+- Primary language:
+- Secondary language use:
+- Voice engine and version:
+- Audio editor:
+- Animation software:
+- Approved character references:
+- Continuity references:
 
-## Story beats
+## Premise
 
-List the scene's essential beats in order. Include the trigger, reactions, escalation or development, and payoff. Do not write dialogue yet.
+One sentence describing the situation that drives the episode.
+
+## Character objectives
+
+| Character | What they want | What they hide | What changes |
+|---|---|---|---|
+
+## Story and comedy beats
+
+| Beat | Action / new information | Comic or emotional function | Visual opportunity |
+|---|---|---|---|
 
 ## Natural dialogue draft
 
-Write the complete scene as a normal script with character names and spoken lines only. Do not insert TTS values or lengthy stage directions at this stage.
+Write the complete scene in character names and spoken lines only. No TTS values or long stage directions.
 
-Read it aloud. Revise any line that sounds translated, stiff, over-explained, generic, or unlike the character. Preserve natural interruptions, short reactions, and conversational rhythm where appropriate.
+Read the full exchange aloud. Apply the Russian dialogue guide, comedy guide and idiom audit.
 
-**Dialogue naturalness decision:** PASS / REVISE  
-**Uncertain Russian wording:** [list, or "none identified"]  
-**Native-speaker review:** completed / recommended / not available
+- Story / comedy: PASS / REVISE
+- Russian naturalness: PASS / REVISE
+- Internal linguistic review:
+- Native-speaker review: not available / recommended / complete
+- Uncertain wording:
+- User approval: pending / approved
 
-## Scene [number]: [short title]
+## Production dialogue
 
-**Visual context:** Describe what the audience sees in one or two sentences.
-
-**Character objectives:** What each speaker wants in this moment.
+Repeat this block for each spoken line.
 
 ### Dialogue line
 
-**ID:** S01-L001  
-**Speaker:** [Character]  
-**Language:** [Russian / English]  
-**Spoken text:** "Exact complete words spoken."  
-**Speech act:** [Question / statement / request / command / exclamation / fragment / other]  
-**Intent:** [What the character means to achieve]  
-**Conversational function:** [Answering / teasing / avoiding / correcting / reassuring / interrupting / changing subject / other]  
-**Character voice note:** [Why this wording sounds like this character]  
-**Ideal intonation:** [Contour + exact focus location + why]  
-**Emotion:** [Primary emotion + nuance]  
-**Stress/focus:** [Word or syllable; explain only if useful]  
-**Pace:** [Slow / measured / natural / brisk / fast]  
-**Pause:** [Exact location and purpose, or none]  
-**Voice quality:** [Warm / breathy / firm / hesitant / excited / etc., or neutral]  
-**Animation cues:** [Face, eyes, head, gesture, posture, listener reaction, mouth movement]
+- Dialogue ID: S01-L001
+- Speaker:
+- Language:
+- Spoken text: exact approved words
+- Speech act:
+- Conversational function:
+- Objective:
+- Subtext:
+- Character voice:
+- Ideal intonation:
+- Focus word or phrase:
+- Emotion and emotional change:
+- Pace:
+- Pause and purpose:
+- Vocal texture:
+- Pronunciation / lexical stress:
+- Physical action:
+- Facial expression:
+- Eye direction:
+- Head / body / hand gesture:
+- Listener reaction:
+- Mouth-sync note:
+- TTS engine / voice:
+- Supported settings:
+- Implementation: DIRECT / TEXT-SHAPED / SEGMENTED / POST-PRODUCED / APPROXIMATE / HUMAN
+- Limitation:
+- Review status:
 
-**TTS settings:**
-- Speed: [value or baseline-relative direction]
-- Pitch: [value or baseline-relative direction]
-- Volume: [value or baseline-relative direction]
-- Punctuation/text shaping: [exact text treatment, if useful]
-- Implementation status: [direct / text-shaped / segmented / post-produced / approximate / human]
-- Limitation: [what the engine cannot target precisely]
+### Segment plan (only when necessary)
 
-**Segment plan (only when needed):**
+| Segment ID | Exact text | Order | Settings | Join / pause note |
+|---|---|---:|---|---|
 
-| Segment ID | Exact text | Order | Settings / purpose |
-|---|---|---:|---|
-| S01-L001-A | [Phrase chunk] | 1 | [Settings] |
-| S01-L001-B | [Phrase chunk] | 2 | [Settings] |
-
-**Assembly note:** [Pause, order, room tone, crossfade, or "not needed"]
+Keep the original complete line as the master dialogue record. Compare segmented and one-pass audio before approval.
 
 ## Clean dialogue-only export
 
-Provide the complete original spoken lines in recording order. Keep dialogue IDs and speaker labels as metadata, but do not include emotion labels, arrows, stage directions, or TTS notes in the actual text.
+Preserve exact approved wording and recording order. Include speaker labels and dialogue IDs as metadata. Exclude emotions, acting notes, stage directions and TTS settings from spoken text.
 
-This export must preserve the approved natural Russian wording exactly. Do not rewrite it into a more formal register during export.
+## Voice audition and settings sheet
 
-## TTS settings sheet
-
-| Dialogue ID | Character | Speed | Pitch | Volume | Implementation status |
+| Character | Engine / model | Voice | Baseline | Audition result | Licence status |
 |---|---|---|---|---|---|
 
-Use the user's actual available scale. Do not invent numeric values or assume a provider's parameter range.
+| Dialogue ID | Character | Speed | Pitch | Volume | Implementation | Audio review |
+|---|---|---|---|---|---|---|
+
+Use only actual engine settings and scales. Do not invent numeric values.
+
+## Storyboard and shot list
+
+| Shot ID | Duration | Framing / camera | Screen direction | Action / key pose | Speaker / listener | Face / eyes | Mouth sync | Sound / transition |
+|---|---:|---|---|---|---|---|---|---|
+
+Include a note for each important reaction hold and comic pause. Use the final approved audio as the timing reference.
+
+## Visual assets
+
+- Model sheets:
+- Expression sheets:
+- Mouth / viseme set:
+- Character rigs:
+- Props:
+- Backgrounds:
+- Grayscale / line-weight reference:
+- Asset licence notes:
 
 ## Production notes
 
-- **Russian idiomaticity review:**
-- **Lines revised after read-aloud:**
-- **Ambiguous lines requiring approval:**
-- **Names and pronunciation:**
-- **Continuity checks:**
-- **Known TTS limitations:**
-- **Lines requiring manual editing or human recording:**
-- **Voice generation status:** Not generated / draft / approved
-- **Script status:** PASS / REVISE
-- **Audio status:** Not reviewed / approximate / approved
+- Lines revised after read-aloud:
+- Idioms and colloquial expressions checked:
+- Native-speaker review:
+- Pronunciation issues:
+- Character continuity:
+- Voice limitations:
+- Russian lip-sync corrections:
+- Shots needing hand-drawn animation:
+- Audio edits:
+- Known production risks:
+
+## Approval gates
+
+- Premise: pending / approved
+- Natural dialogue: pending / approved
+- Production script: pending / approved
+- Voice audition: pending / approved
+- Character look: pending / approved
+- Storyboard / animatic: pending / approved
+- Animation pilot: pending / approved
+- Full preview: pending / approved
+- Final render: pending / approved
+
+## Final status
+
+- SCRIPT: PASS / REVISE
+- RUSSIAN: INTERNAL REVIEW / NATIVE REVIEW PENDING / NATIVE REVIEW COMPLETE
+- VOICE: NOT TESTED / AUDITION / PROVISIONAL / APPROVED
+- AUDIO: NOT HEARD / REVIEWED / PASS / HOLD
+- VISUAL DESIGN: PROVISIONAL / APPROVED
+- ANIMATION: NOT STARTED / IN PROGRESS / PASS / REVISE
+- LIP SYNC: NOT TESTED / FIRST PASS / MANUALLY REVIEWED / PASS / HOLD
+- LICENCES: NOT CHECKED / UNRESOLVED / CLEARED
+- EPISODE: IN PRODUCTION / NEEDS APPROVAL / RELEASE READY
