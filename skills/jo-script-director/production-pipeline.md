@@ -160,3 +160,11 @@ For an already-rendered episode, do not restart production or rewrite approved d
 
 Update the project log with decisions and actual changes. A review recommendation is not a completed edit. Do not alter approved dialogue, character canon, music or branding without explicit approval.
 
+## 9. Vertical-format and comedy-reference application
+
+For portrait episodes and Shorts, create the storyboard on a 9:16 canvas. Review the composition at phone size before detailed animation. Avoid a narrow landscape strip surrounded by large unused black areas unless that treatment is a deliberate creative decision. Captions must be readable without hiding facial expressions, mouths, hands or props.
+
+When studying an animated comedy reference, extract transferable mechanisms rather than copying its expression: character conflict, escalating awkwardness, status reversal, contrast between personalities, close-up reactions and deliberate silent beats. Apply these mechanisms only where they fit JO's characters and story.
+
+For each key exchange, check whether the audience can read the premise, follow the escalation and recognise the payoff. Plan the listener's reaction and the pause that lets the joke land. Do not impose a fixed formula or shorten a pause without evidence that it harms the scene.
+
