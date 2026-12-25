@@ -11,8 +11,9 @@ Use this template after the premise and natural dialogue have passed their first
 - Format / aspect ratio:
 - Scene location and time:
 - Characters present:
-- Primary language:
-- Secondary language use:
+- Episode language: Russian only
+- Russian-only compliance: NOT CHECKED / PASS / FAIL
+- Foreign-language wording detected: none / listed for correction
 - Voice engine and version:
 - Audio editor:
 - Animation software:
@@ -40,7 +41,8 @@ Write the complete scene in character names and spoken lines only. No TTS values
 Read the full exchange aloud. Apply the Russian dialogue guide, comedy guide and idiom audit.
 
 - Story / comedy: PASS / REVISE
-- Russian naturalness: PASS / REVISE
+- Russian-only compliance: PASS / FAIL
+- Russian grammar and naturalness: PASS / REVISE
 - Internal linguistic review:
 - Native-speaker review: not available / recommended / complete
 - Uncertain wording:
@@ -122,7 +124,9 @@ Include a note for each important reaction hold and comic pause. Use the final a
 ## Production notes
 
 - Lines revised after read-aloud:
-- Idioms and colloquial expressions checked:
+- Foreign-language scan completed:
+- Audience-facing text manually inspected:
+- Russian grammar, idiom and colloquial expressions checked:
 - Native-speaker review:
 - Pronunciation issues:
 - Character continuity:
@@ -147,7 +151,8 @@ Include a note for each important reaction hold and comic pause. Use the final a
 ## Final status
 
 - SCRIPT: PASS / REVISE
-- RUSSIAN: INTERNAL REVIEW / NATIVE REVIEW PENDING / NATIVE REVIEW COMPLETE
+- LANGUAGE COMPLIANCE: NOT CHECKED / PASS / FAIL
+- RUSSIAN EDITORIAL: INTERNAL REVIEW / NATIVE REVIEW PENDING / NATIVE REVIEW COMPLETE
 - VOICE: NOT TESTED / AUDITION / PROVISIONAL / APPROVED
 - AUDIO: NOT HEARD / REVIEWED / PASS / HOLD
 - VISUAL DESIGN: PROVISIONAL / APPROVED
