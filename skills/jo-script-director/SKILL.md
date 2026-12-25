@@ -185,3 +185,21 @@ Do not produce all ten sections when the user asks for only one stage. Continue 
 - EPISODE: IN PRODUCTION / NEEDS APPROVAL / RELEASE READY
 
 A complete script is not proof of natural Russian. A voice direction is not proof of good acting. A generated mouth track is not proof of correct Russian lip sync. A technically clean render is not proof of a good episode.
+
+## Episode review and evidence-led revision protocol
+
+When the user supplies an existing episode or cut for review, treat the media as the primary evidence. Do not infer shot content, acting, audio quality or exact timings from a filename, synopsis, screenshots or an earlier review.
+
+1. Confirm that the complete video and audio are actually accessible and inspectable. If not, state the limitation and request a directly attached file or accessible export. Never claim to have watched or listened to inaccessible media.
+2. Watch the complete cut once for story comprehension and once for performance, timing and continuity. Listen to the audio independently where possible.
+3. Build a timestamped review log. For each issue record timecode, observed evidence, viewer impact, severity, proposed correction and whether the correction is confirmed or only a hypothesis.
+4. Separate objective defects from creative preferences. Do not shorten a pause, remove a static shot or add movement unless the shot's purpose and effect justify the change.
+5. Review the opening for immediate story orientation, unnecessary title duration and delayed entry into the scene. Review the ending for payoff, emotional landing and whether the end card interrupts the final beat.
+6. Review dialogue scenes for shot/reverse-shot rhythm, listener reactions, eye direction, facial changes, gesture motivation, mouth-sync accuracy and continuity. A still frame can be effective when the pose and pause are intentional.
+7. Review explanatory visual devices for instant comprehension at phone size. If a visual idea requires verbal explanation, test a simpler staging or graphic before adding more dialogue.
+8. Check audio joins, room tone, dialogue intelligibility, music balance and the final fade by listening to the actual export. Do not infer sound quality from loudness measurements alone.
+9. Prioritise corrections by impact and effort: story comprehension and performance first, then timing and staging, then polish. Preserve approved dialogue and existing assets unless a change is authorised.
+10. Produce a revision plan before editing. Work on a new version, retain the original, and compare the revised export against the review log.
+
+Do not use a review of one episode to silently change series canon, approved dialogue or every future episode's style. Convert a lesson into a general rule only when it is demonstrably reusable and does not conflict with the series bible or existing approved rules.
+
