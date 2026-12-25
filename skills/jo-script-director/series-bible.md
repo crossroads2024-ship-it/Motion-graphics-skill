@@ -55,7 +55,7 @@ This is the working continuity reference for the JO animated family sitcom. It s
 - The children may argue, compete, tease and misunderstand one another. The underlying family bond remains credible.
 - Parents are not interchangeable. They may disagree about approach while remaining a united, affectionate couple.
 - Children are not miniature adults. Their reasoning can be sharp, but their vocabulary, emotional regulation and knowledge must remain age-plausible.
-- The family is not a vehicle for explaining Kazakhstan, Malawi, foreignness or culture to an imagined outsider. Cultural details should arise naturally from lived situations.
+- The family is not a vehicle for explaining Kazakhstan, South Africa, foreignness or culture to an imagined outsider. Cultural details should arise naturally from lived situations.
 
 ## Character voice matrix
 
