@@ -151,3 +151,16 @@ The Episode 2 editorial example remains contextual: «Тысяча. Я моги�
 
 **Review status:** NOT ACCESSIBLE / NOT REVIEWED / REVIEWED / REVISION PLAN READY / REVISION IN PROGRESS / REVISION VERIFIED.
 
+## Vertical comedy and composition checks
+
+- [ ] The scene was composed natively for the intended 9:16 frame.
+- [ ] The active scene uses the portrait frame intentionally; large unused black bands are deliberate rather than accidental.
+- [ ] Faces, gestures and props remain readable at phone size.
+- [ ] Captions are legible and do not obscure facial acting or important action.
+- [ ] Shot choices support the comic beat: establishing view, two-shot, close-up or reaction.
+- [ ] The exchange has a clear premise, escalation and payoff where appropriate.
+- [ ] Character contrast and status reversals arise naturally from the characters.
+- [ ] Silent sceptical looks, eye movements and changing reactions have been considered.
+- [ ] Pauses are judged by comic intention, not automatically shortened.
+- [ ] Audio measurements are not treated as proof of natural acting or a good mix; the actual soundtrack has been heard.
+
