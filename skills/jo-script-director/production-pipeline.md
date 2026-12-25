@@ -31,6 +31,14 @@ Define premise, lead character, objectives, conflict, emotional shift, ending an
 
 Gate: user approves the premise and story direction.
 
+### Phase B0: Story logic and continuity audit
+
+Before dialogue polishing, create a beat-by-beat outline and a continuity ledger. Record chronology, each character's objective and knowledge, who initiates each important action, who is responsible for it, prop ownership or control, pronoun referents, and the cause and consequence of each beat.
+
+Read the scene in sequence as a first-time viewer. Verify that plans, dates, calls, messages, entrances, exits and physical actions do not contradict one another. Every reply must connect to the preceding line or visible action. Check that the stage directions can physically happen as written. Resolve unclear agency, missing motivation, knowledge gaps and unexplained changes of plan before writing or approving the dialogue.
+
+Gate: STORY LOGIC PASS. Any unresolved contradiction or unclear causal link means REVISE and blocks the dialogue gate. Record the exact issue and smallest proposed correction; do not silently change approved material.
+
 ### Phase B: Natural dialogue
 
 Draft all dialogue directly in Russian. Apply the JO Script Director, Russian dialogue guide, comedy guide and idiom audit. Run the mandatory Russian-only scan and manual inspection of every spoken line and audience-facing text element. Check grammar, syntax, idiom and conversational naturalness. Any foreign-language wording or unresolved material language issue fails the gate. Do not add TTS directions until the words pass.
