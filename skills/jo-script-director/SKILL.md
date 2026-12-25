@@ -50,6 +50,8 @@ Do not damage natural Russian merely to make TTS easier. Find a better phrase, u
 
 ## Required workflow
 
+Read `russian-dialogue-guide.md` whenever writing or revising Russian dialogue. It contains the practical idiomaticity standard and examples. Read `quality-checklist.md` before approval and use `script-template.md` only after the natural dialogue draft has passed its read-aloud review.
+
 ### Step 1: Understand the scene and characters
 
 Identify:
