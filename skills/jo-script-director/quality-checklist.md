@@ -1,22 +1,46 @@
 # JO Script Director: Quality Checklist
 
-A script is not production-ready until every applicable item passes. Report script quality and audio-realisation quality separately.
+A script is not production-ready until every applicable item passes. Report script quality and audio-realisation quality separately. Natural, idiomatic dialogue is a release requirement, not an optional stylistic preference.
 
-## Dialogue and story
-- [ ] Every line has a speaker and unique ID.
-- [ ] Dialogue sounds natural when read aloud in its stated language.
-- [ ] Character intention is clear from the scene.
-- [ ] Russian and English code-switching is intentional and natural.
-- [ ] Character voice and continuity are consistent.
-- [ ] Dialogue is age-appropriate and culturally respectful.
+## Story and scene
+- [ ] The scene has a clear trigger, development, and payoff.
+- [ ] Each character has a believable objective.
+- [ ] Characters react to one another rather than delivering disconnected speeches.
+- [ ] The audience can understand the situation without characters explaining every detail.
+- [ ] Humour and emotion arise naturally from the situation and relationships.
+- [ ] The scene does not force an unnecessary moral or language lesson.
+
+## Russian dialogue naturalness
+- [ ] Russian-led dialogue was composed directly in Russian, not translated word for word from English.
+- [ ] Every line sounds plausible when spoken aloud in its specific context.
+- [ ] Word order, vocabulary, particles, pronouns, forms of address, and register are idiomatic.
+- [ ] The dialogue sounds conversational rather than like written prose, an essay, a textbook, or generic AI output.
+- [ ] Replies connect naturally to the preceding line.
+- [ ] Sentence lengths and structures vary naturally.
+- [ ] Short reactions, interruptions, incomplete sentences, and pauses are used where appropriate, not mechanically.
+- [ ] Characters do not all share the same vocabulary, rhythm, and level of formality.
+- [ ] Children's dialogue sounds age-appropriate and not like an adult explaining a lesson.
+- [ ] Slang and colloquialisms are natural, restrained, and character-appropriate.
+- [ ] Literal translations, redundant explanations, and unnatural TTS-oriented punctuation have been removed.
+- [ ] The complete dialogue has been read aloud as a scene, not merely checked line by line.
+- [ ] Uncertain idioms, jokes, and cultural references are flagged for native-speaker review.
+- [ ] No claim of corpus or native-speaker verification is made unless that review actually happened.
+
+## Character and cultural credibility
+- [ ] Character voice and continuity are consistent with supplied references.
+- [ ] Relationships and forms of address are believable.
+- [ ] Cultural references are accurate and respectful.
+- [ ] Code-switching between Russian and English is motivated by character or situation.
 
 ## Voice direction
+- [ ] Every line has a speaker and unique ID.
 - [ ] Speech act and communicative intent are identified.
-- [ ] Ideal intonation contour is specified, including where the movement occurs.
+- [ ] Ideal intonation contour is specified, including focus location.
 - [ ] Emotion matches the scene.
 - [ ] Main stress/focus is identified where useful.
 - [ ] Pace and pauses are specified.
 - [ ] Pronunciation notes are included for potentially misread names or words.
+- [ ] Spoken text is cleanly separated from production directions.
 
 ## TTS feasibility
 - [ ] Desired performance is distinguished from controls the engine actually supports.
@@ -32,6 +56,7 @@ A script is not production-ready until every applicable item passes. Report scri
 ## Animation
 - [ ] Facial expression supports the line.
 - [ ] Eye direction and gesture are included when relevant.
+- [ ] Listener reactions are considered, not only the speaking character.
 - [ ] Mouth movement can be synchronised to the spoken line.
 - [ ] Cues do not contradict the character's action or emotional state.
 
@@ -44,10 +69,12 @@ A script is not production-ready until every applicable item passes. Report scri
 
 ## Release gate
 
-**SCRIPT PASS:** Dialogue is natural, fully directed, and cleanly separated from production notes.
+**SCRIPT PASS:** Story, character voice, idiomatic Russian, performability, and production directions pass.
+
+**SCRIPT REVISE:** Any important line sounds translated, stiff, generic, over-explained, or unlike the character. Revise before voice generation.
 
 **AUDIO PASS:** The rendered voice has been reviewed and the intended performance is convincing enough for the scene.
 
 **HOLD:** A story-critical delivery remains unclear, a required control is unavailable with no fallback, or audio has not been reviewed.
 
-A complete script is not proof of a correct performance. Never mark an intonation target as achieved without listening to the rendered audio.
+A complete script is not proof of natural dialogue. Grammatically correct Russian is not necessarily idiomatic spoken Russian. A complete direction block is not proof of a correct voice performance.
