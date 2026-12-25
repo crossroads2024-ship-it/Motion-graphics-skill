@@ -195,3 +195,31 @@ The pilot passes only when the characters remain on-model, the dialogue is intel
 - Do not over-detail backgrounds.
 - Do not make every character move at once.
 - Do not render a full episode before a short pilot scene proves the pipeline.
+
+## 13. Existing-episode review and shot-level revision
+
+When reviewing a finished cut, inspect the complete moving image and soundtrack. A storyboard, still frame or written description cannot establish the quality of timing, performance or audio.
+
+Create a shot-level review log with:
+- exact timecode or time range;
+- shot purpose and story information;
+- what is visibly or audibly happening;
+- what is unclear, late, static, inconsistent or distracting;
+- impact on comprehension, character or comedy;
+- recommended change;
+- priority and estimated effort;
+- status: observed, proposed, revised or verified.
+
+Use these principles:
+
+- **Static is not automatically bad.** Keep a held shot when the audience needs time to read a face, absorb a reveal or anticipate a response. Change it only when the hold loses intention or the performance becomes inert.
+- **Animate the thought, not just the body.** A glance, blink, brow shift, breath, head angle or delayed response can communicate a character's internal change more economically than continuous motion.
+- **Give reactions their own timing.** Do not cut away before the listener's reaction lands. Equally, do not hold after the joke has already resolved.
+- **Use motivated camera changes.** A close-up should reveal a change in thought, emotion or information. Do not zoom or cut simply to disguise limited animation.
+- **Keep the gag readable.** Establish the visual setup, direct the viewer's eye to the relevant object or gesture, then allow the payoff to register.
+- **Check at phone size.** Text, diagrams, props, silhouettes and facial expressions must remain legible in the intended vertical or mobile format.
+- **Protect the final beat.** Do not let an end card, logo or transition steal the reaction or punchline. The ending graphic should begin after the story's final beat has landed.
+- **Use precise timing notes.** Write the intended action and hold in frames or timecode when known. Do not invent exact timings before inspecting the source clip.
+
+For a revision, preserve the original render and project. Make changes in a new version, render a low-resolution comparison first, and verify every correction against the review log.
+
