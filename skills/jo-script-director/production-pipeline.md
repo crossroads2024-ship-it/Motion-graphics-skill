@@ -120,7 +120,7 @@ Use these statuses:
 
 For every external asset, record source, author, licence, attribution, date accessed and intended use. Separate reference-only material from assets cleared for publication.
 
-For AI voices and local TTS, separately verify the code licence, model weights, voice assets, dataset terms and commercial-use conditions. Do not infer commercial permission from a repository's code licence.
+For AI voices and local TTS, read tts-voice-library.md and separately verify the code licence, model weights, voice assets, dataset terms and commercial-use conditions. The current Russian Piper commercial-use starter set is Denis, Dmitri and Natasha only. Do not infer commercial permission from a repository's code licence. Use local cached synthesis rather than relying on hosted free services, and do not download model weights until disk space and user approval are checked.
 
 ## 6. Quality control
 
