@@ -22,6 +22,22 @@ python tools/jo-language-gate/check_ru.py FOLDER --sign A --by NAME
 
 The first command writes `qa-report.md` in the folder; that is the final export QA report. A sign-off is a person stating they did the review. Claude may sign only a review it actually carried out, and never one that needs hearing.
 
+## Story logic gate (stage A0, before script approval)
+
+- [ ] A beat-by-beat cause-and-effect chain has been checked
+- [ ] Chronology, dates, future plans and time jumps are consistent
+- [ ] The initiator and responsible person for every call, message and important action are clear
+- [ ] Character knowledge, beliefs and motivations are plausible at each beat
+- [ ] Pronouns and references have clear referents
+- [ ] Props, physical actions and stage directions agree with the dialogue
+- [ ] Every reply follows from the preceding line or visible action
+- [ ] A first-time viewer can follow the scene without unstated assumptions
+- [ ] Any deliberate misunderstanding is distinguishable from an accidental continuity error
+- Story logic status: PASS / REVISE / HOLD
+- Internal review by / date:
+
+A0 must be PASS before stage A can pass. A contradiction, unexplained change of plan, unclear action owner or missing causal link means REVISE. Do not proceed by guessing what the writer intended.
+
 ## Script approval (stage A)
 
 - [ ] Every line and visible text is Russian
