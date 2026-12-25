@@ -11,19 +11,6 @@ This guide describes the intended human performance and practical ways to approx
 - **Rise-fall ↗↘:** pitch rises and then falls. Can signal strong emotion, emphasis, surprise, or insistence.
 - **Mixed:** describe movement across the phrase, such as a small rise on a name followed by a fall on the main clause.
 
-## English: useful neutral defaults
-
-| Utterance type | Common neutral contour | Qualification |
-|---|---|---|
-| Yes/no question | Often rising ↗ | Can fall when confident, formal, rhetorical, or complete. |
-| WH-question | Often falling ↘ | Can rise when surprised, asking for repetition, or leaving the question open. |
-| Statement | Often falling ↘ | Can rise when uncertain or seeking confirmation. |
-| Incomplete list | Level or rising on non-final items; fall on final item | Follow meaning. |
-| Confirmation check | Often rise on the tag | A fall can sound more assertive. |
-| Echo question | Often rise-fall or strong rise | Surprise or disbelief. |
-| Polite request | Often gentle fall-rise or rise | Avoid an exaggerated mechanical rise. |
-| Incomplete thought | Often level or slight rise | Must sound unfinished. |
-
 ## Russian: practical defaults
 
 Russian is not English with different words. Use these as broad guidance and check naturalness with a fluent Russian speaker when precision matters.
@@ -35,26 +22,24 @@ Russian is not English with different words. Use these as broad guidance and che
 - Surprise, disbelief, insistence, politeness, and unfinished speech change the contour.
 - Avoid flattening Russian dialogue into monotone.
 
-## Example: "Mom, am I Kazakh?"
+## Example: «Мам, а я казах?»
 
-**Sincere child asking for information**
-- Intent: genuinely wants to know.
-- Ideal contour: gentle rise towards and on "Kazakh".
-- Emotion: curious, slightly uncertain.
-- Focus: "Kazakh".
-- Basic TTS route: use a question mark; set the line's pitch slightly above the character's neutral baseline if that is available; keep speed natural and volume gentle. This encourages a question but does not guarantee a rise specifically on "Kazakh".
-- Stronger workaround: generate "Mom, am I" and "Kazakh?" as separate phrase chunks, then join with a natural short pause. Listen for a seam. If the second chunk sounds detached, regenerate using a longer chunk such as "am I Kazakh?".
-- Status: **text-shaped** with one TTS line; **segmented** if the chunks are separately generated. Neither guarantees a precise within-word contour.
+**Искренний вопрос ребёнка**
+- Намерение: ребёнок действительно хочет понять.
+- Интонация: мягкое движение тона к смысловому фокусу «казах»; завершение определяется контекстом, а не механическим правилом.
+- Эмоция: любопытство, лёгкая неуверенность.
+- Фокус: «казах».
+- Базовый подход к TTS: использовать вопросительную интонацию, если движок её поддерживает; сохранить естественный темп и мягкую громкость. Знак вопроса сам по себе не гарантирует нужного движения тона.
 
-**Disbelief**
-- Intent: checking something surprising.
-- Ideal contour: stronger rise or rise-fall on "Kazakh".
-- TTS route: slightly higher line pitch and more animated punctuation may help. Use phrase segmentation only if the result materially improves after listening.
+**Недоверие**
+- Намерение: ребёнок проверяет неожиданную информацию.
+- Интонация: более выраженное движение тона на смысловом фокусе.
+- Подход к TTS: немного изменить параметры только в пределах реальных возможностей движка; проверить результат на слух.
 
-**Challenge**
-- Intent: pushing back.
-- Ideal contour: firm fall or rise-fall.
-- TTS route: lower or firmer line pitch if available, deliberate speed, and a full stop or question mark according to syntax. Do not rely on punctuation alone.
+**Вызов**
+- Намерение: ребёнок возражает.
+- Интонация: твёрдое завершение или контур с подъёмом и падением.
+- Подход к TTS: выбирать темп, высоту и пунктуацию по возможностям конкретного движка. Не полагаться на пунктуацию как на автоматическое управление интонацией.
 
 ## Practical TTS control ladder
 
