@@ -142,3 +142,21 @@ Do not scale until one representative pilot scene proves:
 - the production time per finished minute is understood.
 
 Record actual time, file size, tool requirements and failure points. Use measured results to decide the next investment.
+
+## 8. Existing-episode audit and revision loop
+
+For an already-rendered episode, do not restart production or rewrite approved dialogue by default. Begin with an evidence-led audit.
+
+1. Verify that the source video and audio are accessible. If not, stop and request a direct upload or another genuinely accessible source. Never claim to have reviewed unavailable media.
+2. Preserve the original video, project files, audio and assets.
+3. Watch the full episode for story and emotional comprehension, then review it shot by shot for acting, timing, staging, continuity and technical defects. Listen to the soundtrack separately.
+4. Record every proposed change with timecode, evidence, impact, priority and verification status.
+5. Separate must-fix defects from optional creative improvements. Do not equate stillness with poor animation or movement with quality.
+6. Prioritise story clarity, performance, comic timing and audio continuity before decorative polish.
+7. Fix the opening and ending only when the review shows that titles or end cards delay or interrupt the story.
+8. For a confusing visual explanation, test a clearer visual arrangement at phone size before adding explanatory dialogue.
+9. Revise in a new version using existing tools, rigs, art, music and assets wherever possible. Do not install new software or acquire paid services merely to complete a revision.
+10. Render a lightweight preview, compare it against the original and review the complete revised cut. Mark each issue fixed only after the relevant section has been inspected in the new export.
+
+Update the project log with decisions and actual changes. A review recommendation is not a completed edit. Do not alter approved dialogue, character canon, music or branding without explicit approval.
+
