@@ -120,11 +120,13 @@ A strong ending should feel earned by the premise. It may:
 
 Avoid a moral-of-the-story speech. Avoid explaining the punchline after it has landed.
 
-## 9. English and Russian
+## 9. Russian-only storytelling
 
-The series is Russian-first. English should arise from the characters' lives and motivations. A language misunderstanding is useful when it reveals character or advances the plot, not when it exists only to teach vocabulary.
+JO is Russian-only in everything the audience hears or reads. Do not write English dialogue, bilingual jokes, foreign-language quotations or isolated English words, even when the story concerns language learning or a character works as an English teacher.
 
-Write Russian directly in Russian. Keep English lines idiomatic in English. The surrounding Russian reactions must sound natural. Never make a character speak unnaturally merely to set up a bilingual joke.
+A language-related story may still be used, but its premise, misunderstanding, explanation and payoff must all be expressed in Russian. Rebuild the comic mechanism around Russian wording, a paraphrase, a mistaken interpretation, a visual clue or a character's reaction. Do not insert a foreign phrase and assume that translating the surrounding lines makes the episode Russian-only.
+
+Write every line directly as natural Russian. Preserve the intended character motivation and comic effect without reproducing the foreign-language source phrase.
 
 ## 10. Episode length and pacing
 
