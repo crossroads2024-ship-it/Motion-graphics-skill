@@ -36,6 +36,18 @@ Write a private objective for each character before writing dialogue. Examples i
 
 A character's spoken words may conceal the real objective. That gap creates subtext and comedy.
 
+## 2.5. Audit story logic before writing jokes
+
+A funny line cannot repair a scene whose actions do not make sense. Before writing dialogue, map the scene in chronological order and test the causal chain.
+
+For each beat, state: who acts, what they want, what they know, what triggers the action, what physically happens, and what changes as a result. Track who initiates calls and messages, who is expected to act, who actually acts, who holds important props, and what each pronoun refers to. Check that a future plan does not become an immediate action without a motivated change.
+
+Read the sequence as an audience member who has not seen the outline. Every response must follow from the previous line or visible action. If a viewer has to guess why someone is calling, waiting, leaving, hiding something or handing over an object, the beat needs clarification.
+
+Do not mistake deliberate comic misdirection for accidental continuity error. A character may misunderstand or lie, but the audience must be able to recognise the intended misunderstanding from the information shown. The writer must know the truth of the situation even when a character does not.
+
+If the cause, chronology, action owner, character knowledge or physical staging is unclear, revise the beat before polishing its wording.
+
 ## 3. Use a flexible sitcom beat structure
 
 A compact scene can use:
