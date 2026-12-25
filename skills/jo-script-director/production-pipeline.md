@@ -33,9 +33,9 @@ Gate: user approves the premise and story direction.
 
 ### Phase B: Natural dialogue
 
-Draft Russian directly in Russian. Apply the JO Script Director, Russian dialogue guide, idiom audit and comedy guide. Do not add TTS directions until the words pass.
+Draft all dialogue directly in Russian. Apply the JO Script Director, Russian dialogue guide, comedy guide and idiom audit. Run the mandatory Russian-only scan and manual inspection of every spoken line and audience-facing text element. Check grammar, syntax, idiom and conversational naturalness. Any foreign-language wording or unresolved material language issue fails the gate. Do not add TTS directions until the words pass.
 
-Gate: user approves the natural dialogue.
+Gate: Russian-only compliance and Russian editorial checks PASS; user approves the natural dialogue.
 
 ### Phase C: Production script
 
@@ -118,7 +118,8 @@ For AI voices and local TTS, separately verify the code licence, model weights, 
 
 Check the whole scene, not just isolated frames or lines:
 - story clarity and comic payoff;
-- idiomatic Russian and correct English;
+- Russian-only compliance across dialogue and all audience-facing text;
+- Russian grammar, idiom, syntax and conversational naturalness;
 - character-specific performance;
 - pronunciation and audio joins;
 - face and model consistency;
