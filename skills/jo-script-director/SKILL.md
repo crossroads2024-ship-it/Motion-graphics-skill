@@ -101,6 +101,32 @@ Create a compact beat outline before dialogue. Check character objectives, confl
 
 Do not imitate a reference series. Extract general craft principles only.
 
+### Phase 2.5: Story logic, continuity and causality gate (mandatory)
+
+Before drafting or approving dialogue, perform a separate scene-logic pass. Do not treat speaker labels, grammatical correctness or a funny premise as proof that the scene makes sense.
+
+Create a compact continuity ledger for every scene, recording where relevant:
+- chronological order and any time jumps;
+- who initiates each call, visit, message, decision or physical action;
+- what each character knows, believes, wants and is trying to hide at that exact moment;
+- who is present, who can hear or see what, and who is holding or controlling each important prop;
+- the subject and referent of pronouns and phrases such as «она», «он», «туда», «сейчас» and «в субботу»;
+- the cause of each action and the consequence that follows.
+
+Then test the scene from beginning to end:
+1. Build a beat-by-beat cause-and-effect chain. Every important action must have a clear trigger and a believable consequence.
+2. Check chronology and plans. A future call, visit or promise must not silently become an immediate action or a different person's responsibility.
+3. Check agency and ownership. Make clear who is expected to call, who actually calls, who speaks, who acts and who has the relevant object.
+4. Check character knowledge. No character may react to information they have not plausibly heard, seen or inferred.
+5. Check dialogue adjacency. Each reply must make sense as a response to the preceding line or visible action. If it does not, add a motivated bridge or rewrite it.
+6. Check referents and ambiguity. If two people or events could fit «она», «он» or another reference, make the intended meaning clear without relying on the writer's private knowledge.
+7. Check stage directions against dialogue. Actions, props, eyelines, entrances, exits and phone use must agree with what the characters say.
+8. Read the scene as a first-time viewer who knows only the series bible and what the episode has shown. Do not fill gaps using unstated assumptions.
+
+For any unresolved contradiction, missing motivation, unclear action owner, broken chronology or unexplained change of plan, mark STORY LOGIC: REVISE and SCRIPT: REVISE. State the exact conflicting beats and the smallest repair. Do not silently invent a new story fact or rewrite approved dialogue. A continuity ledger is a reasoning aid, not a substitute for reading the complete scene.
+
+Example failure: «Бабуля в субботу позвонит» followed later by «Зачем ждать субботы? Звони сейчас» is unclear unless the scene establishes why Диас can call her now and why the earlier plan was for her to call. The writer must resolve the call direction and motivation, not merely polish the wording.
+
 ### Phase 3: Natural dialogue pass
 
 Write the complete scene in natural Russian. Use the established character voices. Let characters interrupt, evade, react, hesitate and leave things unsaid when appropriate.
