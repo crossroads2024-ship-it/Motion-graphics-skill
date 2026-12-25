@@ -93,7 +93,7 @@ Gate: user approves final render and publication.
 
 ## 3. Approval discipline
 
-Approval of one phase does not approve later phases. Never spend money, activate paid credits, publish, deploy or overwrite production assets without explicit approval.
+Approval of one phase does not approve later phases. Never spend money, activate paid credits, publish, deploy or overwrite production assets without the user's explicit approval.
 
 Use these statuses:
 - NOT STARTED
@@ -120,7 +120,7 @@ Use these statuses:
 
 For every external asset, record source, author, licence, attribution, date accessed and intended use. Separate reference-only material from assets cleared for publication.
 
-For AI voices and local TTS, read tts-voice-library.md and separately verify the code licence, model weights, voice assets, dataset terms and commercial-use conditions. The current Russian Piper commercial-use starter set is Denis, Dmitri and Natasha only. Do not infer commercial permission from a repository's code licence. Use local cached synthesis rather than relying on hosted free services, and do not download model weights until disk space and user approval are checked.
+For AI voices and local TTS, read tts-voice-library.md and separately verify the code licence, model weights, voice assets, dataset terms and commercial-use conditions. The current licence-screened Russian shortlist comprises the Piper voices Denis, Dmitri and Natasha, TeraTTSv2 Russian profiles ru_f1 and ru_m5, and tiny-voca-ru profiles F and M. These are audition candidates, not approved character assignments. Do not infer commercial permission from a repository's code licence. Use local cached synthesis rather than relying on hosted free services, and do not download model weights until disk space and user approval are checked.
 
 ## 6. Quality control
 
@@ -176,4 +176,3 @@ For portrait episodes and Shorts, create the storyboard on a 9:16 canvas. Review
 When studying an animated comedy reference, extract transferable mechanisms rather than copying its expression: character conflict, escalating awkwardness, status reversal, contrast between personalities, close-up reactions and deliberate silent beats. Apply these mechanisms only where they fit JO's characters and story.
 
 For each key exchange, check whether the audience can read the premise, follow the escalation and recognise the payoff. Plan the listener's reaction and the pause that lets the joke land. Do not impose a fixed formula or shorten a pause without evidence that it harms the scene.
-
