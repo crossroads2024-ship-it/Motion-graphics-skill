@@ -223,3 +223,19 @@ Use these principles:
 
 For a revision, preserve the original render and project. Make changes in a new version, render a low-resolution comparison first, and verify every correction against the review log.
 
+## 14. Vertical composition and reference comedy lessons
+
+A previously inspected vertical animated comedy reference used character conflict, escalating awkward questions, status reversals and a strong contrast between exaggerated and composed behaviour. Its close-up sceptical expressions and changing reactions helped land punchlines. Apply the underlying craft selectively to JO without copying its specific scenes or character designs.
+
+For JO vertical 9:16 shots:
+
+- Design the staging for the full portrait frame from the start. Do not simply place a landscape scene in the centre of a portrait canvas.
+- Use the vertical space for purposeful character scale, foreground/background depth, entrances, props, gestures and reaction framing.
+- Avoid large unused black bands above and below a narrow central action strip unless the negative space is a deliberate visual device.
+- Keep faces, hands, props and captions within safe viewing areas. Check the actual phone-size preview.
+- Make captions readable without covering eyes, mouths or important gestures.
+- Use close-ups for a meaningful change in thought, scepticism or emotional response. Use two-shots when the relationship or status contrast is the joke.
+- Let the listener's silent reaction complete the exchange where it adds comic value.
+
+A comic exchange should normally make its premise legible, escalate the awkwardness or conflict, then deliver a payoff or status reversal. Vary the pattern; avoid formulaic escalation in every scene.
+
