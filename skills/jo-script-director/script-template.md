@@ -29,6 +29,21 @@ One sentence describing the situation that drives the episode.
 | Character | What they want | What they hide | What changes |
 |---|---|---|---|
 
+## Story logic and continuity ledger
+
+Complete this before dialogue approval. Add or remove rows as needed.
+
+| Beat / order | Who acts | Objective / knowledge at this moment | Trigger / cause | Action and action owner | Prop / location | Consequence / next beat | Continuity check |
+|---|---|---|---|---|---|---|---|
+
+- Chronology and dates checked: PASS / REVISE
+- Calls, messages and action initiators checked: PASS / REVISE
+- Character knowledge and motivation checked: PASS / REVISE
+- Pronoun and reference clarity checked: PASS / REVISE
+- Physical actions, props and stage directions checked: PASS / REVISE
+- First-time-viewer logic check: PASS / REVISE
+- Story logic status: NOT CHECKED / PASS / REVISE
+
 ## Story and comedy beats
 
 | Beat | Action / new information | Comic or emotional function | Visual opportunity |
