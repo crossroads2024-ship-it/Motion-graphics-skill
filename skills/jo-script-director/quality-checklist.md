@@ -15,6 +15,22 @@ A JO episode is not production-ready because its script is complete or its video
 - [ ] The family's affection and credibility remain intact.
 - [ ] The scene is original and does not copy a named show's protected expression.
 
+## Story logic, continuity and causality
+
+- [ ] A beat-by-beat cause-and-effect chain has been checked from the opening through the ending.
+- [ ] The chronology is clear, including dates, future plans, elapsed time and any time jumps.
+- [ ] The initiator and responsible person for every important call, visit, message, decision and action are explicit.
+- [ ] A character's plan is not silently changed into another person's plan or an immediate action.
+- [ ] Each character knows only what they have plausibly heard, seen, been told or inferred.
+- [ ] Each important prop has a clear holder, owner or controller when that matters to the action.
+- [ ] Pronouns and references have unambiguous referents in context.
+- [ ] Every reply follows naturally from the preceding line or visible action.
+- [ ] Stage directions, dialogue, props, entrances, exits, eyelines and phone actions agree.
+- [ ] The scene makes sense to a first-time viewer without relying on unstated writer knowledge.
+- [ ] Contradictions, missing motivations and unexplained changes of plan are corrected before SCRIPT PASS.
+- [ ] A continuity ledger or equivalent beat-by-beat check has been completed for every scene with interacting actions, plans or props.
+- [ ] Any unresolved story-logic issue results in STORY LOGIC: REVISE and SCRIPT: REVISE, never SCRIPT PASS.
+
 ## Russian-only language compliance and editorial quality
 Stage gates and their checks: production-gates.md.
 
