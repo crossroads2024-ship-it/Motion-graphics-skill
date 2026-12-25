@@ -130,3 +130,24 @@ For every idiom, set phrase, colloquial formula, nickname, teasing expression an
 - [ ] Never claim native-speaker verification without an actual reviewer.
 
 The Episode 2 editorial example remains contextual: «Тысяча. Я могила!» is preferred to the less secure clipped «Тысяча. Могила!» in that exchange. Do not reuse it as a universal rule.
+
+## Existing-episode review and revision checklist
+
+- [ ] The complete source video was accessible and watched. If not, review status is HOLD.
+- [ ] The soundtrack was actually heard, including transitions, pauses and ending.
+- [ ] The review covers the complete episode, not only selected screenshots or isolated clips.
+- [ ] Every proposed correction has a timecode and observable evidence.
+- [ ] Story-critical issues are distinguished from subjective polish.
+- [ ] Static shots were assessed for intention before being marked as defects.
+- [ ] Facial acting, eye direction, listener reactions and gesture motivation were reviewed.
+- [ ] Explanatory visuals and text are readable at the intended phone display size.
+- [ ] Opening titles do not unnecessarily delay story entry.
+- [ ] The final story beat lands before the end card or logo.
+- [ ] Audio joins, room tone, dialogue clarity and music balance were checked by listening.
+- [ ] Approved dialogue, character canon and approved assets were preserved unless the user authorised a change.
+- [ ] The original project and export remain untouched.
+- [ ] Revisions were made in a new version and checked in a complete preview.
+- [ ] Each issue is labelled proposed or verified fixed. Recommendations are not reported as completed work.
+
+**Review status:** NOT ACCESSIBLE / NOT REVIEWED / REVIEWED / REVISION PLAN READY / REVISION IN PROGRESS / REVISION VERIFIED.
+
