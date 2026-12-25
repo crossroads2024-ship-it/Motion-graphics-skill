@@ -202,3 +202,40 @@ Follow `script-template.md`. Every line needs a unique dialogue ID. Every genera
 - Claim unsupported TTS features.
 - Approve Russian dialogue solely because it is grammatically correct.
 - Approve a critical audio contour without listening to the rendered audio.
+
+
+## Mandatory idiom and expression audit
+
+Before marking any Russian dialogue **SCRIPT PASS**, run a separate idiom-and-pragmatics audit. This is distinct from the general grammar and read-aloud checks.
+
+For every idiom, proverb, set phrase, colloquial formula, teasing expression, nickname, and elliptical reply:
+
+1. Check the complete expression as spoken in this exact context. Do not approve a fragment merely because the intended idiom is recognisable.
+2. Check its normal grammatical shape, required words, case, word order, and whether speakers actually use the shortened form.
+3. Check register and pragmatics: does it sound playful, rude, old-fashioned, theatrical, adult, childish, regional, or deliberately unusual?
+4. Check whether this particular character, at this age and in this relationship, would plausibly use it.
+5. Read the line together with the preceding and following lines. A phrase can be idiomatic in isolation but awkward as a response.
+6. If uncertain, do not label it PASS. Offer a safer natural alternative and mark the expression for native-speaker review. Never invent certainty or claim native verification.
+
+Pay special attention to clipped idioms and one-word fragments. Prefer the complete conventional expression unless the shortened version is demonstrably natural in the scene. Do not add or remove words simply to make a line shorter or more dramatic.
+
+### Editorial case study: the secrecy line in Episode 2
+
+In the exchange:
+
+Амина: Тысяча.
+Диас: Пятьсот!
+Амина: Тысяча. Я могила!
+
+The preferred editorial version is **«Тысяча. Я могила!»** rather than **«Тысяча. Могила!»**. The complete first-person expression makes the promise of secrecy clearer and avoids relying on a clipped fragment whose naturalness is less certain.
+
+This is a contextual editorial decision, not a universal rule that every character must use this phrase. Do not copy the line into unrelated scenes. Apply the audit to the expression required by each new context.
+
+### Approval discipline
+
+A self-review is not a native-speaker review. Report these separately:
+- **Internal linguistic review:** the skill's own assessment.
+- **Native-speaker review:** completed only when an actual native speaker has reviewed the wording.
+- **Unresolved expressions:** list any idioms, jokes, forms of address, or colloquialisms that remain uncertain.
+
+If a line fails the idiom audit, revise it before voice settings or TTS generation. Do not pass an episode to audio production merely because the story and storyboard are approved.
