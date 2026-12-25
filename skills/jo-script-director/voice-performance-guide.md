@@ -122,6 +122,14 @@ Before recommending a model for commercial production, verify separately:
 
 An MIT code licence does not automatically license model weights, voice recordings or training data. If any material term is unclear, mark the engine as research-only until resolved.
 
+## 7A. JO's verified local Russian TTS starter library
+
+Read tts-voice-library.md before selecting or generating a JO synthetic voice. The current Piper commercial-use guidance lists three Russian medium candidates whose training chains permit commercial use: ru_RU-denis-medium (CC0), ru_RU-dmitri-medium (CC0 dataset, with CC BY 4.0 attribution for its hifi_tts_92 base), and ru_RU-natasha-medium (CC BY 4.0, with attribution). Preserve the exact model cards and confirm the downloaded model revision matches the current training chain. This is a three-voice starter set, not a complete six-to-eight-character cast.
+
+Do not use Ruslan for monetised JO output under its CC BY-NC-SA dataset terms. Do not treat ordinary Silero Russian models or RHVoice Lab voices as commercially cleared; their published terms include non-commercial restrictions. Community voice models require separate provenance and speaker-permission checks.
+
+Use a pinned local Piper installation and cached local model files so generation does not depend on a hosted service, API quota or temporary free tier. Check available disk space before downloading models. Do not add large model weights to Git by default. Never silently substitute a different model when generation fails.
+
 ## 8. Voice audition protocol
 
 Use the same test pack for each candidate engine:
