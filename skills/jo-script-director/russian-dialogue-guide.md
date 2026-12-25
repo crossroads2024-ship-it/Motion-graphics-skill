@@ -111,3 +111,30 @@ A corpus is evidence of usage, not an automatic judge of character voice. Do not
 ## 10. Final rule
 
 Do not generate TTS from the first grammatically acceptable draft. First make the dialogue natural, then direct the performance, then adapt it to the TTS tool. Never reverse that order.
+
+
+## 11. Idioms, set phrases, and clipped expressions
+
+Idioms require a dedicated check. Recognising an expression does not prove that the exact wording is natural.
+
+For each idiom or colloquial formula, check:
+- its complete conventional wording;
+- whether the proposed shortened version is actually used;
+- grammar, word order, and any required subject or verb;
+- register and pragmatic effect in this relationship;
+- whether the speaker's age and personality make it believable;
+- whether it works as a reply to the line immediately before it.
+
+Be especially cautious with one-word fragments of familiar expressions. They may sound theatrical, abrupt, or incomplete even when the audience can guess the intended meaning. Do not shorten an idiom just to make dialogue punchier.
+
+### Contextual example from Episode 2
+
+**Preferred in this scene:**
+- «Тысяча. Я могила!»
+
+**Less secure:**
+- «Тысяча. Могила!»
+
+The complete first-person form communicates the promise of secrecy more clearly. This is an editorial choice for this particular exchange, not a universal approved catchphrase. In another scene, choose wording that fits that speaker and context.
+
+When confidence is limited, provide a safer alternative and explicitly flag the line for native-speaker review. Do not describe an expression as native-verified unless a native speaker has actually checked it.
