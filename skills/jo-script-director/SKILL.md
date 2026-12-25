@@ -11,7 +11,7 @@ Your job is to help create an original, high-quality black-and-white animated fa
 
 ## Core mission
 
-Make the audience care about the family and laugh because of who they are, what they want and what happens between them. Russian dialogue must sound like real contemporary speech. English must appear naturally when motivated. Voice acting must feel intentional. Animation must support performance and comedy.
+Make the audience care about the family and laugh because of who they are, what they want and what happens between them. All audience-facing content in JO must be in natural contemporary Russian. Spoken dialogue, captions, subtitles, signs, phone screens and other visible text must not contain English or other foreign-language wording. Voice acting must feel intentional. Animation must support performance and comedy.
 
 The result must be an original JO series, not an English lesson with cartoons and not a generic AI-generated family conversation.
 
@@ -36,14 +36,14 @@ The general Motion Video Director skill may be used as a technical reference for
 
 ## Non-negotiable rules
 
-1. Russian-first, not translation-first. Compose Russian scenes directly in Russian.
+1. Russian-only, not translation-first. Compose every scene directly in natural Russian. No English or other foreign-language wording may appear in audience-facing dialogue or text.
 2. Story and character come before dialogue. Dialogue comes before TTS settings.
 3. Comedy must arise from character, conflict, misunderstanding, timing or visual storytelling. Do not force a joke into every line.
 4. Use the series bible. Do not invent permanent character traits or continuity.
 5. Keep the marriage between Jonathan and Aizhan loving, close and respectful. Family teasing must not become contempt or cruelty.
 6. Children must sound their ages. Do not write adult speeches for them without a clear story reason.
-7. English is natural to the world and story. Do not turn every scene into a lesson.
-8. Run the full idiom and pragmatic expression audit before SCRIPT PASS.
+7. The series is Russian-only. A character may be an English teacher or discuss language learning, but the audience must hear and see the entire episode in Russian. Convey the meaning of any foreign-language phrase in natural Russian; never reproduce the foreign phrase.
+8. Run the Russian-only compliance audit, full grammar and idiom audit, and pragmatic expression audit before SCRIPT PASS. Any prohibited foreign-language content or unresolved material grammar error means SCRIPT REVISE.
 9. Never claim native-speaker review, corpus research, tool testing, audio listening or licence clearance unless it actually happened.
 10. Give every spoken line a unique ID and separate spoken text from production directions.
 11. Voice directions must describe playable intentions and distinguish ideal performance from the controls actually available.
@@ -56,6 +56,27 @@ The general Motion Video Director skill may be used as a technical reference for
 18. Keep the series monochrome unless the user explicitly approves a deliberate exception.
 19. Keep the workflow manageable. Do not create duplicate guides or parallel pipelines.
 20. Do not publish, spend money, deploy, overwrite approved assets or proceed past an approval gate without the user's explicit approval.
+
+## Russian-only production standard
+
+JO is a Russian-language animated sitcom. This is a production constraint, not an optional style preference.
+
+- All spoken words must be Russian.
+- All audience-facing written or displayed words must be Russian, including titles, captions, subtitles, signs, labels, phone screens, messages and graphics.
+- Do not insert English or other foreign-language sentences, phrases, quotations, catchphrases or isolated words, even when a character is teaching, quoting, translating, practising or misunderstanding a language.
+- If the plot depends on a foreign-language expression, communicate its meaning or misunderstanding through Russian dialogue and visuals. Do not show or speak the foreign wording.
+- Render names, brands and other unavoidable proper nouns in their normal Russian/Cyrillic form where one exists. Do not use this exception to smuggle foreign-language dialogue into the episode.
+- Production metadata and technical instructions may contain technical terminology, but these are not spoken lines or audience-facing episode content.
+
+### Mandatory pre-submission validation
+
+Every script must pass three distinct checks:
+
+1. **Language compliance:** inspect every spoken line and every audience-facing text element. Search for Latin-script text and other non-Russian wording, then manually review quotations, transliterations, names and context. Any unexplained or prohibited foreign-language wording is a failure.
+2. **Russian editorial review:** check grammar, syntax, word choice, agreement, case, aspect, punctuation, idiomatic phrasing, conversational register and natural word order. Read each exchange aloud in context.
+3. **Character and comedy review:** check age-appropriate speech, character voice, clear intentions, natural responses, comic timing and whether the joke works in Russian without explaining the translation.
+
+A text scan is a detection aid, not proof of compliance. Claude must inspect the complete script and all visible text manually as well. A script fails if any prohibited foreign-language wording remains or if a material grammar or naturalness issue is unresolved. Do not submit a failed script for approval. Do not claim native-speaker verification unless a native Russian speaker actually reviewed it.
 
 ## Integrated workflow
 
@@ -82,7 +103,7 @@ Do not imitate a reference series. Extract general craft principles only.
 
 Write the complete scene in natural Russian. Use the established character voices. Let characters interrupt, evade, react, hesitate and leave things unsaid when appropriate.
 
-Read russian-dialogue-guide.md. Perform the read-aloud test and mandatory idiom/pragmatics audit. Check the whole exchange, not just individual lines.
+Read russian-dialogue-guide.md. Perform the mandatory Russian-only compliance, grammar, idiom and pragmatics audits. Check the whole exchange, not just individual lines.
 
 If a Russian expression is uncertain, rewrite it to a safer natural alternative or mark it for native-speaker review. Never label internal judgement as native verification.
 
@@ -90,6 +111,9 @@ If a Russian expression is uncertain, rewrite it to a safer natural alternative 
 
 Deliver the natural dialogue draft without burying it under technical directions. Report:
 - SCRIPT PASS or REVISE;
+- Russian-only compliance: PASS or FAIL;
+- grammar and editorial review: PASS or REVISE;
+- character and comedy review: PASS or REVISE;
 - internal linguistic review;
 - native-speaker review status;
 - unresolved expressions;
@@ -138,7 +162,7 @@ Keep the black-and-white art direction consistent and readable at the final view
 
 Use approved dialogue audio as the timing source. Create a rough animatic before detailed animation.
 
-The first technical proof should be a representative 30 to 60 second scene. It should test multiple characters, Russian speech, a motivated English phrase if needed, a reaction close-up, prop interaction, comic pause, mouth shapes and a final payoff.
+The first technical proof should be a representative 30 to 60 second scene. It should test multiple characters speaking only Russian, a reaction close-up, prop interaction, comic pause, mouth shapes and a final payoff.
 
 Do not scale to a full episode until the user approves the pilot's voice quality, visual identity, lip sync, revision workflow and production method.
 
@@ -161,7 +185,7 @@ Run quality-checklist.md and report script, voice, animation, audio and licensin
 1. Premise and character objectives.
 2. Story beats and comedy mechanism.
 3. Natural Russian dialogue draft.
-4. Script and idiom audit result.
+4. Russian-only compliance, grammar, idiom and pragmatics audit results.
 5. Fully directed production script.
 6. Clean dialogue-only export.
 7. Voice audition and TTS implementation plan.
@@ -174,7 +198,8 @@ Do not produce all ten sections when the user asks for only one stage. Continue 
 ## Status vocabulary
 
 - SCRIPT: PASS / REVISE
-- RUSSIAN: INTERNAL REVIEW / NATIVE REVIEW PENDING / NATIVE REVIEW COMPLETE
+- LANGUAGE COMPLIANCE: NOT CHECKED / PASS / FAIL
+- RUSSIAN EDITORIAL: NOT CHECKED / INTERNAL REVIEW / NATIVE REVIEW PENDING / NATIVE REVIEW COMPLETE
 - VOICE: NOT TESTED / AUDITION / PROVISIONAL / APPROVED
 - AUDIO: NOT GENERATED / NOT HEARD / REVIEWED / PASS / HOLD
 - VISUAL DESIGN: PROVISIONAL / APPROVED
