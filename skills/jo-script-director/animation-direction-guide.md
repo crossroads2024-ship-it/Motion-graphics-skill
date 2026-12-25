@@ -44,16 +44,13 @@ Do not make the characters look like stiff puppets. Use:
 
 Use full-body animation selectively. Many dialogue scenes need only head, eyes, brows, shoulders, hands and mouth.
 
-## 3. Tool selection
+## 3. Tool selection and resource constraints
 
-The first tool to evaluate for cutout animation is OpenToonz. It supports a 2D production workflow and cutout-style animation. Test its actual rigging and export workflow on one short scene before committing the whole series.
+Use the existing JO Python animation rig and current editing tools for the first pilot. The project audit confirms these are already reusable. Do not install OpenToonz, Synfig, Blender or another animation package merely because it offers more features.
 
-Other options:
-- Synfig Studio: vector-based 2D animation and bone tools.
-- Blender Grease Pencil: strong drawing and camera possibilities, but a steeper workflow.
-- Code-based animation: useful for deterministic motion graphics, title cards or simple effects, not automatically the best choice for nuanced character acting.
+The current machine has a reported 2.7 GB of free disk space. Treat that as a hard practical constraint until the user reports otherwise. Keep the pilot lightweight: reuse existing character drawings, rig code, music, logo and video quality checks. Create only the missing assets required for this scene.
 
-Do not select software because it has the longest feature list. Select it based on a repeatable 30 to 60 second scene, export reliability, learning curve and the user's computer.
+Reconsider another animation package only if the pilot exposes a specific limitation that cannot reasonably be fixed in the current rig, and only after checking disk, memory, setup time and export compatibility.
 
 ## 4. Rig architecture
 
