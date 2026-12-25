@@ -23,7 +23,7 @@ Before substantive JO work, read the relevant documents in this folder:
 2. comedy-writing-guide.md: premise, story beats, escalation, visual humour and timing.
 3. russian-dialogue-guide.md: idiomatic Russian and conversational writing.
 4. quality-checklist.md: mandatory script, voice, animation and release gates.
-5. intonation-guide.md: Russian and English prosody.
+5. intonation-guide.md: Russian prosody.
 6. voice-performance-guide.md: acting direction, TTS auditions, engine limitations and audio QA.
 7. animation-direction-guide.md: black-and-white art direction, rigs, mouth shapes, storyboards and lip sync.
 8. production-pipeline.md: project phases, approval gates, local-first policy and licensing.
