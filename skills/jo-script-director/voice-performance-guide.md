@@ -86,18 +86,25 @@ Use this compact direction block for performance-critical lines:
 
 The direction must be achievable. If the engine cannot execute a requested contour, say so and choose a practical fallback.
 
-## 6. TTS implementation ladder
+## 6. Human recording first, TTS second
 
-Use the simplest route that sounds convincing:
+For the first JO pilot, prefer human performance recorded on an available phone. Natural acting, timing and emotional connection matter more than studio equipment.
 
-1. One-pass generation using verified controls.
-2. Text shaping with natural syntax and punctuation.
-3. SSML or provider markup only after testing support in the selected engine.
-4. Phrase-level segmentation at natural breath or syntactic boundaries.
-5. Local post-production using subtle pitch, speed, volume or pause edits.
-6. Human recording for a small number of story-critical lines if available and approved.
+Recording protocol:
+1. Choose a quiet, soft-furnished room. Turn off fans, television and other avoidable noise.
+2. Use the same phone, recording app, room and microphone position for the session where possible.
+3. Place the phone on a stable surface or stand. Keep the microphone a consistent distance from the performer and out of direct breath blasts.
+4. Record one character at a time where practical. Keep separate raw files for each line or clearly marked take.
+5. Record at the highest practical uncompressed quality available. WAV is preferred if the phone supports it; otherwise retain the original file without repeated conversion.
+6. Record at least two or three takes of emotionally important lines. Include a short natural pause before and after each take.
+7. Do not apply noise reduction, compression, pitch correction or speed changes during capture. Preserve untouched originals.
+8. Label files with episode, scene, dialogue ID, character and take number.
+9. Listen back on headphones. Re-record lines with clipping, room echo, handling noise or inconsistent distance.
+10. Obtain clear permission for the intended use of each performer's voice. Obtain appropriate guardian permission for minors. Keep private recordings local unless an upload is approved.
 
-Never split every line into tiny fragments. Segmentation can damage coarticulation, room tone and emotional continuity. Always compare the joined version with a one-pass take.
+A native Russian reviewer should check pronunciation, stress, natural phrasing and performance. If review is not yet available, mark the take provisional rather than approved.
+
+Use TTS only as a fallback or controlled comparison when human recording is unavailable or unsuitable. Never split every line into tiny fragments. Segmentation can damage coarticulation, room tone and emotional continuity.
 
 ## 7. Free and local tool policy
 
