@@ -113,6 +113,28 @@ Stage gates and their checks: production-gates.md.
 - [ ] Russian mouth-shape output has been manually reviewed.
 - [ ] Automatic lip sync is treated as a first pass, not a final authority.
 
+## Animation execution and rig verification
+- [ ] The full animation-execution-playbook.md was read before detailed shot execution.
+- [ ] The actual animation project and rig were inspected, not inferred from the skill documentation.
+- [ ] An Animation Capability Map cites real source files and functions/classes.
+- [ ] Each capability is labelled VERIFIED, PARTIAL, MISSING or NOT TESTED.
+- [ ] No rig controls, APIs, keyframe formats, command-line flags or numeric ranges were invented.
+- [ ] Each shot has a purpose, duration estimate, framing, blocking, start/end poses and transition.
+- [ ] Character thought, objective and emotional change are translated into readable acting cues.
+- [ ] Visual comedy mechanism is deliberate: contrast, escalation, sceptical reaction, status reversal, visual contradiction, misdirection, silent beat or callback where appropriate.
+- [ ] Speaker and listener acting are both planned; reaction shots are not automatic or omitted by default.
+- [ ] Key actions specify anticipation, action, contact/accent, follow-through, end pose and hold where relevant.
+- [ ] Eyes, brows, head, mouth and body support the same emotional beat.
+- [ ] Hand and prop transfers have explicit holder, contact and final-state continuity.
+- [ ] Camera movement and cuts are motivated by information, emotion or comedy.
+- [ ] Timing uses the project's verified frame rate and approved audio as the dialogue authority.
+- [ ] The blocking or animatic has been reviewed before detailed motion.
+- [ ] A low-resolution motion preview has been reviewed with and without sound.
+- [ ] The scene has been checked at phone size and in its intended aspect ratio.
+- [ ] Russian lip sync has been manually reviewed against the approved audio.
+- [ ] Every high-priority issue has timecoded evidence and a verified correction.
+- [ ] The complete revised preview has been inspected; a successful render command alone is not a PASS.
+
 ## Release and rights
 - [ ] User has approved the full preview.
 - [ ] Export duration, frame rate, resolution and codec are correct.

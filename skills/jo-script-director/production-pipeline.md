@@ -75,7 +75,7 @@ Gate: user approves the animatic.
 
 ### Phase G: Animation pilot
 
-Complete one 30 to 60 second scene with reusable rigs, lip sync, facial acting, camera cuts, props and final sound. Test revisions and export.
+Complete one 30 to 60 second scene with reusable rigs, lip sync, facial acting, camera cuts, props and final sound. Use shot execution sheets mapped to verified rig controls. Test revisions and export. Review the preview with and without sound and at phone size. Do not report ANIMATION PASS from a storyboard or successful render command alone.
 
 Gate: user approves the pilot quality and the production method before scaling to a full episode.
 
@@ -122,7 +122,11 @@ For every external asset, record source, author, licence, attribution, date acce
 
 For AI voices and local TTS, separately verify the code licence, model weights, voice assets, dataset terms and commercial-use conditions. Do not infer commercial permission from a repository's code licence.
 
-## 6. Quality control
+## 6. Animation execution requirement
+
+Before detailed animation, read animation-execution-playbook.md and inspect the actual rig, scene format, controls, render path and preview workflow. Produce an Animation Capability Map that cites real source files and distinguishes VERIFIED, PARTIAL, MISSING and NOT TESTED. Translate shot directions only into controls proven to exist. If the rig is unavailable in the workspace, stop at the audit and request the project files. Never invent rig APIs or claim an action was animated when it was only described. Keep the user's existing Python rig and tools as the default; do not install new software or packages without approval.
+
+## 7. Quality control
 
 Check the whole scene, not just isolated frames or lines:
 - story clarity and comic payoff;
@@ -140,7 +144,7 @@ Check the whole scene, not just isolated frames or lines:
 
 A numerical audio analysis is not a substitute for listening. A storyboard is not proof of animation quality. A rendered frame is not proof of a working scene.
 
-## 7. Pilot-first production economics
+## 8. Pilot-first production economics
 
 Do not scale until one representative pilot scene proves:
 - the chosen voice workflow is affordable and repeatable;
@@ -152,7 +156,7 @@ Do not scale until one representative pilot scene proves:
 
 Record actual time, file size, tool requirements and failure points. Use measured results to decide the next investment.
 
-## 8. Existing-episode audit and revision loop
+## 9. Existing-episode audit and revision loop
 
 For an already-rendered episode, do not restart production or rewrite approved dialogue by default. Begin with an evidence-led audit.
 
@@ -169,7 +173,7 @@ For an already-rendered episode, do not restart production or rewrite approved d
 
 Update the project log with decisions and actual changes. A review recommendation is not a completed edit. Do not alter approved dialogue, character canon, music or branding without explicit approval.
 
-## 9. Vertical-format and comedy-reference application
+## 10. Vertical-format and comedy-reference application
 
 For portrait episodes and Shorts, create the storyboard on a 9:16 canvas. Review the composition at phone size before detailed animation. Avoid a narrow landscape strip surrounded by large unused black areas unless that treatment is a deliberate creative decision. Captions must be readable without hiding facial expressions, mouths, hands or props.
 

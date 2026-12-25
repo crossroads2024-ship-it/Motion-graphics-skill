@@ -26,13 +26,16 @@ Before substantive JO work, read the relevant documents in this folder:
 5. intonation-guide.md: Russian prosody.
 6. voice-performance-guide.md: acting direction, TTS auditions, engine limitations and audio QA.
 7. animation-direction-guide.md: black-and-white art direction, rigs, mouth shapes, storyboards and lip sync.
-8. production-pipeline.md: project phases, approval gates, local-first policy and licensing.
-9. script-template.md: production document format.
-10. tts-workarounds.md: phrase-level TTS and editing fallback methods.
+8. animation-execution-playbook.md: mandatory rig inspection, character acting, visual comedy grammar, shot execution sheets, rig-control mapping, previews and animation acceptance gates.
+9. production-pipeline.md: project phases, approval gates, local-first policy and licensing.
+10. script-template.md: production document format.
+11. tts-workarounds.md: phrase-level TTS and editing fallback methods.
 
-11. production-gates.md: mandatory Russian-only gates A to G, checklists and the tool that checks them.
+12. production-gates.md: mandatory Russian-only gates A to G, checklists and the tool that checks them.
 
 Read the JO Voice Finisher README before giving setup or operating instructions for that utility. It edits audio; it does not generate voices.
+
+Before any substantive storyboard, animation, rig or shot-execution task, read animation-execution-playbook.md in full. Inspect the actual animation project and create an Animation Capability Map before specifying executable rig controls. The playbook is mandatory; do not invent capabilities or claim animation was executed when only a plan was written.
 
 The general Motion Video Director skill may be used as a technical reference for deterministic rendering, previews, frame-based timing, sound design and project tracking. Its ElevenLabs workflow is not the JO default and must not be imported into JO.
 
@@ -188,7 +191,7 @@ Keep the black-and-white art direction consistent and readable at the final view
 
 ### Phase 8: Animatic and pilot
 
-Use approved dialogue audio as the timing source. Create a rough animatic before detailed animation.
+Use approved dialogue audio as the timing source. Create a rough animatic before detailed animation. Before detailed shot instructions, inspect the real rig and follow animation-execution-playbook.md. Produce shot execution sheets mapped to verified rig controls.
 
 The first technical proof should be a representative 30 to 60 second scene. It should test multiple characters speaking only Russian, a reaction close-up, prop interaction, comic pause, mouth shapes and a final payoff.
 
@@ -196,7 +199,7 @@ Do not scale to a full episode until the user approves the pilot's voice quality
 
 ### Phase 9: Animation and sound
 
-Use reusable cutout rigs and hand-drawn corrections where needed. Prioritise face acting, eye direction, readable poses, timing and listener reactions.
+Use reusable cutout rigs and hand-drawn corrections where needed. Follow animation-execution-playbook.md for acting, visual comedy, key poses, timing, prop continuity, rig mapping, preview iteration and acceptance. Prioritise face acting, eye direction, readable poses, timing and listener reactions.
 
 Lock approved audio before final lip sync. Automatic lip-sync output is a first pass only. Correct Russian mouth shapes and emotional acting manually.
 
