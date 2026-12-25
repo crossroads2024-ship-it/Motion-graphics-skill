@@ -82,17 +82,17 @@ The following are illustrative editorial examples, not fixed dialogue for the ch
 
 The shorter version is not always better. The correct version depends on what the character knows, feels, and is reacting to. Never shorten a line if that changes its meaning.
 
-## 7. Example: avoid literal translation
+## 7. Russian-only expression standard
 
-Do not preserve English idioms or sentence order when they sound unnatural in Russian. Translate the communicative intention, not the words.
+JO dialogue and all audience-facing text must be Russian-only. Do not retain an English phrase because a character is quoting, teaching, practising, translating or misunderstanding it. Preserve the communicative intention and any plot-relevant misunderstanding through natural Russian dialogue, action and visual context.
 
-For every translated or bilingual line, ask:
-- Would a Russian speaker phrase this thought differently?
-- Is there a natural Russian expression with the same pragmatic meaning?
-- Does the character's relationship to the listener change the wording?
-- Is the English phrase intentionally being quoted, joked about, or taught?
+For every idea that originated in another language, ask:
+- What does the speaker intend to communicate?
+- How would a Russian speaker naturally express that intention in this exact relationship and situation?
+- Can the misunderstanding or joke be recreated entirely in Russian?
+- Does the Russian wording preserve the story information, emotional effect and comic payoff?
 
-If the line is meant to be spoken in English, keep it in English and make the surrounding Russian response natural.
+Never put the source-language phrase in the spoken line, subtitle, caption, sign, phone screen or other audience-facing text.
 
 ## 8. The read-aloud test
 
@@ -108,9 +108,16 @@ When uncertain, consult a native Russian-speaking reviewer or a reliable spoken-
 
 A corpus is evidence of usage, not an automatic judge of character voice. Do not claim a phrase is verified unless it was actually checked. Mark unresolved uncertainty clearly.
 
-## 10. Final rule
+## 10. Final Russian-only validation
 
-Do not generate TTS from the first grammatically acceptable draft. First make the dialogue natural, then direct the performance, then adapt it to the TTS tool. Never reverse that order.
+Before SCRIPT PASS:
+1. Scan the complete dialogue and all audience-facing text for Latin-script and other non-Russian wording.
+2. Manually inspect every line, quotation, proper noun, caption, sign, phone message and graphic. A scan alone cannot establish compliance.
+3. Read the complete exchange aloud and check grammar, syntax, idiom, register, character voice and conversational logic.
+4. Correct every prohibited foreign-language insertion and every material language error.
+5. Record compliance and editorial results separately. If either fails, mark SCRIPT REVISE.
+
+Do not generate TTS from the first grammatically acceptable draft. First make the Russian dialogue natural and compliant, then direct the performance, then adapt it to the TTS tool. Never reverse that order.
 
 
 ## 11. Idioms, set phrases, and clipped expressions
