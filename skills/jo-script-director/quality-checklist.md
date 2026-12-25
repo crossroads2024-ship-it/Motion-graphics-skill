@@ -78,3 +78,16 @@ A script is not production-ready until every applicable item passes. Report scri
 **HOLD:** A story-critical delivery remains unclear, a required control is unavailable with no fallback, or audio has not been reviewed.
 
 A complete script is not proof of natural dialogue. Grammatically correct Russian is not necessarily idiomatic spoken Russian. A complete direction block is not proof of a correct voice performance.
+
+
+## Idiom and pragmatic expression audit
+
+- [ ] Every idiom, set phrase, colloquial formula, nickname, teasing expression, and elliptical reply has been checked in its complete spoken form.
+- [ ] No clipped idiom has been accepted merely because its intended meaning is recognisable.
+- [ ] The expression's grammar, normal word order, required words, and shortened forms have been checked.
+- [ ] Register and pragmatic effect suit the speaker, age, relationship, and moment.
+- [ ] The expression has been tested in the full exchange, not only in isolation.
+- [ ] Uncertain expressions are marked for native-speaker review and are not described as verified.
+- [ ] The script distinguishes internal linguistic assessment from actual native-speaker review.
+
+**Release rule:** Any important idiom or colloquial expression that remains questionable must be revised to a safer natural alternative or held for native review before TTS generation.
