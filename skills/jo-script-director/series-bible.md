@@ -5,8 +5,7 @@ This is the working continuity reference for the JO animated family sitcom. It s
 ## Series identity
 
 - Format: original black-and-white 2D animated family sitcom.
-- Primary language: contemporary conversational Russian.
-- Secondary language: English, used naturally when motivated by a character, relationship, school, work, misunderstanding, or story event.
+- Language: contemporary conversational Russian only. All spoken dialogue and all audience-facing written or displayed text must be Russian. No English or other foreign-language wording appears in the episode, even when a story concerns language learning.
 - Core setting: a close family navigating ordinary life, parenting, school, culture, identity, language and relationships.
 - Tone: warm, observant, witty, occasionally absurd, emotionally credible. Comedy must never cancel the family's affection.
 - Visual identity: monochrome ink-led artwork, strong readable silhouettes, expressive faces, controlled shadows, recognisable locations and consistent character proportions.
@@ -37,7 +36,7 @@ This is the working continuity reference for the JO animated family sitcom. It s
 - Role: father; foreign English teacher.
 - Relationship: loving husband and engaged father.
 - Established story evidence: playful, affectionate, sometimes overexcited by the children's English, and capable of becoming emotionally touched.
-- Writing direction: Russian should sound like a believable person speaking Russian, not a caricatured foreigner. English may appear naturally, but avoid turning every scene into a lesson.
+- Writing direction: Russian should sound like a believable person speaking Russian, not a caricatured foreigner. His profession as an English teacher may shape his knowledge, stories and behaviour, but he and the other characters still speak only Russian in the series.
 - Performance direction: distinguish warmth, amusement, surprise and sincere emotion. Do not use one generic cheerful delivery.
 - Do not invent his nationality, accent details, backstory or biography unless supplied by the user.
 
@@ -65,7 +64,7 @@ Use this as a starting hypothesis, not an immutable rule. Update it only when th
 |---|---|---|---|---|
 | Диас | Short, clipped, sometimes mumbled | Deflection, dry response, accidental honesty | Denies, withdraws, bargains | A small admission after resistance |
 | Амина | Quick, clear, decisive | Observation, literal interpretation, opportunistic timing | Doubles down, negotiates | A confident look or a quick change of tone |
-| Джонатан | Warm, conversational, variable rhythm | Enthusiasm, language contrast, affectionate overreaction | Tries to explain, then reveals feeling | Voice softens or becomes unexpectedly sincere |
+| Джонатан | Warm, conversational, variable rhythm | Enthusiasm, overexplaining, affectionate overreaction | Tries to explain, then reveals feeling | Voice softens or becomes unexpectedly sincere |
 | Айжан | Controlled, concise, observant | Deadpan response, precise correction, knowing silence | Becomes direct and practical | A look, pause or understated remark |
 
 ## Continuity ledger
@@ -85,7 +84,7 @@ Do not treat a one-off gag as permanent character behaviour unless the story est
 2. A small recognisable problem is often stronger than a large artificial plot.
 3. Each recurring character needs an objective, not just lines.
 4. The best joke often reveals something true about the character.
-5. English is part of the world, not the product being sold.
+5. Jonathan's English-teaching profession is part of his character background, but the audience-facing series remains entirely in Russian.
 6. A warm ending does not require a moral or sentimental speech.
 7. A running joke should evolve, not repeat unchanged.
 
