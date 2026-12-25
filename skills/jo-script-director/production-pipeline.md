@@ -43,13 +43,15 @@ Apply the script template. Add line IDs, objectives, subtext, performance direct
 
 Gate: user approves the production script.
 
-### Phase D: Voice auditions and audio
+### Phase D: Human voice recording and audio
 
-Test suitable no-cost or local engines using the same audition pack. Confirm code, model, voice and dataset licensing before commercial use. Select provisional character voices only after listening to multiple lines.
+For the first JO pilot, record the approved dialogue using available performers and a phone in a quiet room. Keep the original unprocessed recordings, make several takes of performance-critical lines, and label every file by scene, dialogue ID, character and take. Maintain consistent microphone distance and record separate tracks where practical.
 
-Generate a short test scene before bulk generation. Check pronunciation, acting, consistency and editing effort. Do not assume a script direction can be realised by a TTS engine.
+Obtain written permission for the intended use of each performer's voice. For minors, obtain appropriate parent or guardian permission. Keep recordings local unless the user approves an upload.
 
-Gate: user approves the voice test and audio direction.
+Arrange a native Russian review of pronunciation, stress and conversational naturalness. Do not mark the Russian or performance as approved before the review and listening pass. Use free/local TTS only as a fallback or comparison, with separate licence checks for code, model, voice and dataset.
+
+Gate: user approves the selected takes and audio direction; native Russian review status is recorded separately.
 
 ### Phase E: Visual development
 
@@ -96,6 +98,9 @@ Use these statuses:
 ## 4. Low-cost and local-first policy
 
 - Do not use ElevenLabs as a default or require ElevenLabs credits.
+- Human-recorded dialogue on an available phone is the default first test. Do not install a new TTS engine or animation package before proving a need.
+- Continue with the user's existing Python animation rig and current tools. Do not install OpenToonz, Synfig, Blender or other new animation software for the first pilot.
+- Respect the reported 2.7 GB free disk space. Do not download large models, packages or asset libraries without checking actual size and obtaining approval.
 - Prefer local or free tools where quality and licensing are adequate.
 - Check disk space, RAM, CPU/GPU and setup requirements before downloading large models.
 - Do not install packages, models or extensions without explaining material size, requirements and risks.
