@@ -203,3 +203,19 @@ When the user supplies an existing episode or cut for review, treat the media as
 
 Do not use a review of one episode to silently change series canon, approved dialogue or every future episode's style. Convert a lesson into a general rule only when it is demonstrably reusable and does not conflict with the series bible or existing approved rules.
 
+## Reference-video lessons: observed comedy and vertical composition
+
+A previously inspected 2:55.6 animated comedy reference demonstrated several transferable craft lessons. Treat these as observed examples, not mandatory formulas:
+
+- Character-conflict humour can be built through escalating awkward questions and status reversals.
+- A strong contrast between an exaggerated character and a composed character can create comic tension.
+- Close-up sceptical looks and changing facial reactions can sell a punchline as effectively as spoken dialogue.
+- Build each comic exchange around premise, escalation and payoff, with a clear emotional intention behind key lines.
+- Plan silent eye, facial and physical reactions, not only spoken performance.
+- Choose wide shots, close-ups, reaction shots and two-shots according to the information and emotional beat each shot must deliver.
+- Time pauses and reactions deliberately. Do not mechanically shorten every hold.
+
+For vertical work, compose natively for 9:16. Keep the active scene, faces, gestures and captions using the available frame area intentionally. Do not place a narrow horizontal scene strip in the centre of a vertical canvas with large unused black regions unless that is a deliberate, story-motivated design choice. Captions should remain readable and should not obscure expressions or important action.
+
+The reference video's audio measurements were approximately -14.3 LUFS integrated and -0.3 dBFS peak. These are measurements of that export only, not a JO target or evidence of natural voice acting. Always listen to the soundtrack and judge performance separately.
+
